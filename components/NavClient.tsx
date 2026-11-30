@@ -5,6 +5,7 @@ import { usePathname } from 'next/navigation'
 import { Icon } from './icons'
 import { lp, parsePathname, type Lang } from '@/lib/i18n'
 import type { ConfiguracionContent } from '@/content/pages/configuracion'
+import Arrow, { sinFlecha } from '@/components/Arrow'
 
 export type NavTexts = { menu: ConfiguracionContent['menu']; aviso: ConfiguracionContent['aviso'] }
 
@@ -61,7 +62,7 @@ function RouteStrip({ lang, strip, aviso }: { lang: Lang; strip: StripItem[]; av
       <div className="notif-body" key={slug} aria-live="polite">
         <strong>{t.direct}</strong>
         <span className="dot"/>
-        <span>{r.origen} ({r.iataOrigen}) → {r.destino} ({r.iataDestino})</span>
+        <span>{r.origen} ({r.iataOrigen}) <Arrow/> {r.destino} ({r.iataDestino})</span>
         <span className="dot"/>
         {frecuencia && (
           <>
@@ -71,7 +72,7 @@ function RouteStrip({ lang, strip, aviso }: { lang: Lang; strip: StripItem[]; av
         )}
         <span>{formatDuracion(r.duracionMin)} {t.flight}</span>
         <span className="dot"/>
-        <Link href={lp(lang, `/rutas/${slug}/`)} className="notif-link">{t.seeRoute}</Link>
+        <Link href={lp(lang, `/rutas/${slug}/`)} className="notif-link">{sinFlecha(t.seeRoute)} <Arrow/></Link>
       </div>
       <button className="notif-close" onClick={() => setOpen(false)} aria-label={t.close}>
         <span aria-hidden="true">×</span>

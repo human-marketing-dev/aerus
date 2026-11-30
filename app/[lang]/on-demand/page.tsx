@@ -9,6 +9,7 @@ import { isLang, lp } from '@/lib/i18n'
 import { getPage } from '@/lib/content'
 import { seoMetadata } from '@/lib/seo'
 import defaults from '@/content/pages/on-demand'
+import Arrow from '@/components/Arrow'
 
 const PATH = '/on-demand/'
 
@@ -54,7 +55,7 @@ export default async function OnDemandPage({ params }: PageProps<'/[lang]/on-dem
                   <p className="corp-servicio-titulo">{s.titulo}</p>
                   <p className="corp-servicio-desc">{s.desc}</p>
                   <span className="corp-servicio-arr">
-                    {s.cta} <Icon name="arrow-right" size={13} />
+                    {s.cta} <Arrow/>
                   </span>
                 </Link>
               ))}

@@ -2,6 +2,7 @@
 import { useState } from 'react'
 import { Icon } from './icons'
 import type { ConfiguracionContent } from '@/content/pages/configuracion'
+import Arrow from '@/components/Arrow'
 
 // Parte de cliente del boletín; los textos llegan de components/Newsletter.tsx (Sanity).
 export default function NewsletterClient({ t }: { t: ConfiguracionContent['boletin'] }) {
@@ -28,7 +29,7 @@ export default function NewsletterClient({ t }: { t: ConfiguracionContent['bolet
               required
             />
             <button type="submit">
-              {sent ? t.gracias : t.enviar} <Icon name="arrow-right" size={14}/>
+              {sent ? t.gracias : t.enviar} <Arrow/>
             </button>
           </form>
           <ul className="perks">

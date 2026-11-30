@@ -9,6 +9,7 @@ import { isLang, lp } from '@/lib/i18n'
 import { getPage } from '@/lib/content'
 import { seoMetadata } from '@/lib/seo'
 import defaults from '@/content/pages/ayuda-facturacion'
+import Arrow from '@/components/Arrow'
 
 const PATH = '/ayuda/facturacion/'
 
@@ -129,7 +130,7 @@ export default async function FacturacionPage({ params }: PageProps<'/[lang]/ayu
                     className="btn btn-primary fact-portal-btn"
                   >
                     {t.portalBtn}
-                    <span className="fact-portal-btn-arr" aria-hidden="true">↗</span>
+                    <Arrow dir="up-right"/>
                   </a>
 
                   <div className="fact-portal-rfc-row">
@@ -146,7 +147,7 @@ export default async function FacturacionPage({ params }: PageProps<'/[lang]/ayu
                   <p className="fact-sidebar-help-text">{t.helpText}</p>
                   <Link href={lp(lang, t.contactHref)} className="docs-related-link" style={{ borderBottom: 'none' }}>
                     <span>{t.contactCta}</span>
-                    <span className="docs-related-arr" aria-hidden="true">›</span>
+                    <Arrow className="docs-related-arr"/>
                   </Link>
                 </div>
               </aside>

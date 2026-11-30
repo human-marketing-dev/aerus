@@ -10,6 +10,7 @@ import { isLang, lp } from '@/lib/i18n'
 import { getPage } from '@/lib/content'
 import { seoMetadata } from '@/lib/seo'
 import defaults from '@/content/pages/experiencia'
+import Arrow from '@/components/Arrow'
 
 const PATH = '/experiencia/'
 
@@ -52,7 +53,7 @@ export default async function ExperienciaPage({ params }: PageProps<'/[lang]/exp
                   <p className="exp-servicio-titulo">{s.titulo}</p>
                   <p className="exp-servicio-desc">{s.descripcion}</p>
                   <span className="exp-servicio-arr" aria-hidden="true">
-                    {t.conocerMas} <Icon name="arrow-right" size={13} />
+                    {t.conocerMas} <Arrow/>
                   </span>
                 </Link>
               ))}
@@ -80,7 +81,7 @@ export default async function ExperienciaPage({ params }: PageProps<'/[lang]/exp
             </div>
             <div className="exp-procesos-cta">
               <Link href={lp(lang, t.procesosCtaHref)} className="btn btn-on-dark">
-                {t.procesosCta} <Icon name="arrow-right" size={14} />
+                {t.procesosCta} <Arrow/>
               </Link>
             </div>
           </div>
@@ -102,7 +103,7 @@ export default async function ExperienciaPage({ params }: PageProps<'/[lang]/exp
                   <p className="exp-adicional-titulo">{s.titulo}</p>
                   <p className="exp-adicional-desc">{s.desc}</p>
                   <span className="exp-adicional-arr">
-                    {t.saberMas} <Icon name="arrow-right" size={12} />
+                    {t.saberMas} <Arrow/>
                   </span>
                 </Link>
               ))}

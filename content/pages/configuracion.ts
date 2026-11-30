@@ -73,7 +73,7 @@ const es: ConfiguracionContent = {
     porDia: 'vuelos diarios',
     porSemana: 'vuelos semanales',
     deVuelo: 'de vuelo',
-    verRuta: 'Ver ruta →',
+    verRuta: 'Ver ruta',
     rutas: [
       {
         ruta: {
@@ -374,7 +374,7 @@ const en: ConfiguracionContent = {
     porDia: 'daily flights',
     porSemana: 'weekly flights',
     deVuelo: 'flight',
-    verRuta: 'See route →',
+    verRuta: 'See route',
     rutas: [
       {
         ruta: {

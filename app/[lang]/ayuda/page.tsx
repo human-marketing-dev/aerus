@@ -9,6 +9,7 @@ import { isLang, lp } from '@/lib/i18n'
 import { getPage } from '@/lib/content'
 import { seoMetadata } from '@/lib/seo'
 import defaults from '@/content/pages/ayuda'
+import Arrow from '@/components/Arrow'
 
 const PATH = '/ayuda/'
 
@@ -68,7 +69,7 @@ export default async function AyudaPage({ params }: PageProps<'/[lang]/ayuda'>) 
                   </div>
                   <h3 className="ayuda-cat-title">{cat.titulo}</h3>
                   <p className="ayuda-cat-desc">{cat.descripcion}</p>
-                  <span className="ayuda-cat-arrow" aria-hidden>→</span>
+                  <Arrow className="ayuda-cat-arrow"/>
                 </Link>
               ))}
             </div>

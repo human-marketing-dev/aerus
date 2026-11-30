@@ -3,6 +3,7 @@ import { Icon } from './icons'
 import { lp, type Lang } from '@/lib/i18n'
 import { getRoutes } from '@/lib/red'
 import type { InicioContent } from '@/content/pages/inicio'
+import Arrow from '@/components/Arrow'
 
 // Las rutas vienen de la red de rutas en Sanity (documentos "ruta")
 
@@ -45,7 +46,7 @@ export default async function Directos({ lang, t }: { lang: Lang; t: InicioConte
               {col1.map((r, i) => (
                 <div className="row" key={i}>
                   <div className="from">{r[0]}</div>
-                  <div className="arr"><Icon name="arrow-right" size={20}/></div>
+                  <div className="arr"><Arrow/></div>
                   <div className="to">{r[1]}</div>
                 </div>
               ))}
@@ -54,7 +55,7 @@ export default async function Directos({ lang, t }: { lang: Lang; t: InicioConte
               {col2.map((r, i) => (
                 <div className="row" key={i}>
                   <div className="from">{r[0]}</div>
-                  <div className="arr"><Icon name="arrow-right" size={20}/></div>
+                  <div className="arr"><Arrow/></div>
                   <div className="to">{r[1]}</div>
                 </div>
               ))}
@@ -62,7 +63,7 @@ export default async function Directos({ lang, t }: { lang: Lang; t: InicioConte
           </div>
           <div style={{ marginTop: 40, display: 'flex', gap: 12 }}>
             <Link href={lp(lang, t.ctaHref)} className="btn" style={{ background: 'var(--aerus-deep-forest)', color: 'var(--aerus-spring-green)' }}>
-              {t.cta} <span className="ar"></span>
+              {t.cta} <Arrow/>
             </Link>
           </div>
         </div>

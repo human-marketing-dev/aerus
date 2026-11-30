@@ -37,8 +37,6 @@ export const paginaInicio = definePage({
       texto('titulo', 'Título (parte normal)'),
       texto('tituloAcento', 'Título (parte resaltada)'),
       parrafo('intro', 'Introducción'),
-      texto('etiquetaTarifa', 'Etiqueta "TARIFA"'),
-      texto('etiquetaDe', 'Etiqueta "DE" (TARIFA · 01 DE 03)'),
       texto('incluye', 'Título de la lista de beneficios'),
       texto('reservar', 'Botón reservar (se le agrega el nombre de la tarifa)'),
       enlace('reservarHref', 'Botón reservar · enlace'),

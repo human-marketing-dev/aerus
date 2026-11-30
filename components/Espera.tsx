@@ -1,7 +1,7 @@
 import Link from 'next/link'
-import { Icon } from './icons'
 import { lp, type Lang } from '@/lib/i18n'
 import type { InicioContent } from '@/content/pages/inicio'
+import Arrow from '@/components/Arrow'
 
 
 
@@ -31,7 +31,7 @@ export default function Espera({ lang, t }: { lang: Lang; t: InicioContent['espe
               </div>
               <h3>{s.title}</h3>
               <p>{s.body}</p>
-              <Link href={lp(lang, s.href)} className="arrow-link">{s.cta} <Icon name="arrow-right" size={14}/></Link>
+              <Link href={lp(lang, s.href)} className="arrow-link">{s.cta} <Arrow/></Link>
             </div>
           ))}
         </div>

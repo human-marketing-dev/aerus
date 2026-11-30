@@ -10,6 +10,7 @@ import { isLang, lp } from '@/lib/i18n'
 import { getPage } from '@/lib/content'
 import { seoMetadata } from '@/lib/seo'
 import defaults from '@/content/pages/ayuda-contacto'
+import Arrow from '@/components/Arrow'
 
 const PATH = '/ayuda/contacto/'
 
@@ -87,7 +88,7 @@ export default async function ContactoPage({ params }: PageProps<'/[lang]/ayuda/
                     >
                       {canal.cta}
                       {externo && (
-                        <span aria-hidden="true" style={{ fontSize: 14 }}> ↗</span>
+                        <Arrow dir="up-right"/>
                       )}
                     </a>
                   </div>

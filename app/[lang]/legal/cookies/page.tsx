@@ -11,6 +11,7 @@ import { getPage } from '@/lib/content'
 import { seoMetadata } from '@/lib/seo'
 import defaults, { type CookieRow, type CookiesContent } from '@/content/pages/cookies'
 import { AvisoTraduccion, LEGAL_RT, UI } from '../legal-ui'
+import Arrow from '@/components/Arrow'
 
 const PATH = '/legal/cookies/'
 
@@ -113,7 +114,7 @@ export default async function CookiesPage({ params }: PageProps<'/[lang]/legal/c
                       <li key={r.href}>
                         <Link href={lp(lang, r.href)} className="docs-related-link">
                           <span>{r.label}</span>
-                          <span className="docs-related-arr" aria-hidden="true">›</span>
+                          <Arrow className="docs-related-arr"/>
                         </Link>
                       </li>
                     ))}

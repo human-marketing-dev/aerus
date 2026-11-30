@@ -9,6 +9,7 @@ import { isLang, lp } from '@/lib/i18n'
 import { getPage } from '@/lib/content'
 import { seoMetadata } from '@/lib/seo'
 import defaults from '@/content/pages/on-demand-flight-pass'
+import Arrow from '@/components/Arrow'
 
 const PATH = '/on-demand/flight-pass/'
 
@@ -137,7 +138,7 @@ export default async function FlightPassPage({ params }: PageProps<'/[lang]/on-d
                       <li key={r.href}>
                         <Link href={lp(lang, r.href)} className="docs-related-link">
                           <span>{r.label}</span>
-                          <span className="docs-related-arr" aria-hidden="true">›</span>
+                          <Arrow className="docs-related-arr"/>
                         </Link>
                       </li>
                     ))}

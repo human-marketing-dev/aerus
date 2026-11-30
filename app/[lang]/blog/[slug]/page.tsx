@@ -6,6 +6,7 @@ import type { Metadata } from 'next'
 import { getPost, getAllPosts, formatFecha, type ContentBlock } from '@/lib/blog-data'
 import { notFound } from 'next/navigation'
 import { alternates, isLang, lp } from '@/lib/i18n'
+import Arrow from '@/components/Arrow'
 
 const T = {
   es: {
@@ -128,7 +129,7 @@ export default async function BlogPostPage({ params }: PageProps<'/[lang]/blog/[
                       <li key={p.slug}>
                         <Link href={lp(lang, `/blog/${p.slug}/`)} className="docs-related-link">
                           <span>{p.titulo}</span>
-                          <span className="docs-related-arr" aria-hidden="true">›</span>
+                          <Arrow className="docs-related-arr"/>
                         </Link>
                       </li>
                     ))}

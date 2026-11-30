@@ -50,7 +50,7 @@ const es: AyudaMascotasContent = {
   serviceRefA: '¿Viajas con un ',
   serviceRefStrong: 'animal de servicio',
   serviceRefB: ' (perro guía o de asistencia médica)? Eso es diferente a viajar con mascota y tiene su propio proceso.',
-  serviceRefLink: 'Consulta animales de servicio →',
+  serviceRefLink: 'Consulta animales de servicio',
   serviceRefHref: '/ayuda/requerimientos-especiales/#animales-servicio',
   secciones: [
     {
@@ -162,7 +162,7 @@ const en: AyudaMascotasContent = {
   serviceRefA: 'Traveling with a ',
   serviceRefStrong: 'service animal',
   serviceRefB: ' (guide dog or medical assistance dog)? That’s different from traveling with a pet and has its own process.',
-  serviceRefLink: 'See service animals →',
+  serviceRefLink: 'See service animals',
   serviceRefHref: '/ayuda/requerimientos-especiales/#animales-servicio',
   secciones: [
     {

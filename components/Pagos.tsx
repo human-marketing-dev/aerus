@@ -4,6 +4,7 @@ import { Icon } from './icons'
 import { lp, type Lang } from '@/lib/i18n'
 import { getPage, type Img } from '@/lib/content'
 import inicio from '@/content/pages/inicio'
+import Arrow, { sinFlecha } from '@/components/Arrow'
 
 // Sección "Métodos de pago" (home y Experiencia). Contenido: Sanity → Inicio → Métodos de pago.
 // Lee su contenido por su cuenta para poder usarse en cualquier página.
@@ -65,7 +66,7 @@ export default async function Pagos({ lang }: { lang: Lang }) {
           <div>
             {t.problema}{' '}
             <Link href={lp(lang, t.soporteHref)} style={{ color: 'var(--aerus-spring-green)', textDecoration: 'underline' }}>
-              {t.soporte}
+              {sinFlecha(t.soporte)} <Arrow/>
             </Link>
           </div>
         </div>

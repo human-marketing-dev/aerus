@@ -10,6 +10,7 @@ import type { Metadata } from 'next'
 import { isLang, lp } from '@/lib/i18n'
 import { fill, getPlantilla, plural } from '@/lib/plantillas'
 import defaults, { type PlantillaDestinoContent } from '@/content/pages/plantilla-destino'
+import Arrow from '@/components/Arrow'
 
 const SITE = 'https://aerus.mx'
 
@@ -188,12 +189,12 @@ export default async function DestinoPage({ params }: PageProps<'/[lang]/destino
                             href={lp(lang, `/destinos/${targetSlug}`)}
                             className="destino-route-chip"
                           >
-                            <span className="destino-route-chip-arr" aria-hidden="true">→</span>
+                            <Arrow className="destino-route-chip-arr"/>
                             {nombre}
                           </Link>
                         ) : (
                           <span className="destino-route-chip destino-route-chip--plain">
-                            <span className="destino-route-chip-arr" aria-hidden="true">→</span>
+                            <Arrow className="destino-route-chip-arr"/>
                             {nombre}
                           </span>
                         )}
@@ -230,7 +231,7 @@ export default async function DestinoPage({ params }: PageProps<'/[lang]/destino
                 <div className="destino-cta">
                   <button className="btn btn-primary">
                     {t.searchFlights}
-                    <span className="ar" aria-hidden="true" />
+                    <Arrow/>
                   </button>
                 </div>
               </div>

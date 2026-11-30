@@ -5,6 +5,7 @@ import type { City } from '@/lib/red'
 import Link from 'next/link'
 import { lp, LOCALE_TAG, type Lang } from '@/lib/i18n'
 import type { InicioContent } from '@/content/pages/inicio'
+import Arrow from '@/components/Arrow'
 
 // Textos: Sanity → Inicio → Secciones → Mapa interactivo. Ciudades y rutas: Red de rutas.
 type MapaTexts = InicioContent['mapa']
@@ -308,7 +309,7 @@ export default function RoutesMapInteractive({ lang, t, cities, routes }: Props)
 
           <div className="rmi-cta">
             <Link href={lp(lang, t.verTodasHref)} className="btn btn-primary">
-              {t.verTodas} <span className="ar"></span>
+              {t.verTodas} <Arrow/>
             </Link>
           </div>
         </div>
@@ -324,7 +325,7 @@ export default function RoutesMapInteractive({ lang, t, cities, routes }: Props)
               <ul className="rmi-overlay-list">
                 {connections.map(c => (
                   <li key={c}>
-                    <span className="rmi-arr">→</span>
+                    <Arrow className="rmi-arr"/>
                     {cities[c]?.label ?? c}
                     {isViva(cities, c) && <span className="rmi-viva-tag">V</span>}
                   </li>

@@ -9,6 +9,7 @@ import { isLang, lp } from '@/lib/i18n'
 import { getPage } from '@/lib/content'
 import { seoMetadata } from '@/lib/seo'
 import defaults from '@/content/pages/ayuda-tiempos'
+import Arrow, { sinFlecha } from '@/components/Arrow'
 
 const PATH = '/ayuda/tiempos-aeropuerto/'
 
@@ -122,7 +123,7 @@ export default async function TiemposAeropuertoPage({ params }: PageProps<'/[lan
                       <>
                         {item.texto}{' '}
                         <Link href={lp(lang, item.linkHref)} style={{ color: 'inherit', fontWeight: 500, textDecoration: 'underline', textUnderlineOffset: '2px' }}>
-                          {item.linkLabel}
+                          {sinFlecha(item.linkLabel)} <Arrow/>
                         </Link>
                       </>
                     )}

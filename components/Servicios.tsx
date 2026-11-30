@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { Icon } from './icons'
 import { lp, type Lang } from '@/lib/i18n'
 import type { InicioContent } from '@/content/pages/inicio'
+import Arrow from '@/components/Arrow'
 
 
 
@@ -17,7 +18,7 @@ export default function Servicios({ lang, t }: { lang: Lang; t: InicioContent['s
               {t.titulo}<span className="accent">{t.tituloAcento}</span>
             </h2>
           </div>
-          <Link href={lp(lang, t.verTodosHref)} className="btn btn-outline">{t.verTodos} <span className="ar"></span></Link>
+          <Link href={lp(lang, t.verTodosHref)} className="btn btn-outline">{t.verTodos} <Arrow/></Link>
         </div>
         <div className="grid">
           {t.items.map(s => (
@@ -27,7 +28,7 @@ export default function Servicios({ lang, t }: { lang: Lang; t: InicioContent['s
               {s.badge && <span className="badge">{s.badge}</span>}
               <h3>{s.titulo}</h3>
               <p>{s.texto}</p>
-              <Link href={lp(lang, s.href)} className="footer-link">{t.verMas} <span className="ar"></span></Link>
+              <Link href={lp(lang, s.href)} className="footer-link">{t.verMas} <Arrow/></Link>
             </div>
           ))}
         </div>

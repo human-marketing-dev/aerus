@@ -9,6 +9,7 @@ import { isLang, lp } from '@/lib/i18n'
 import { getPage } from '@/lib/content'
 import { seoMetadata } from '@/lib/seo'
 import defaults from '@/content/pages/experiencia-asistencia-viaje'
+import Arrow, { sinFlecha } from '@/components/Arrow'
 
 const PATH = '/experiencia/asistencia-de-viaje/'
 
@@ -89,7 +90,7 @@ export default async function AsistenciaDeViajePage({ params }: PageProps<'/[lan
                   <p>
                     {t.callout}{' '}
                     <Link href={lp(lang, t.calloutHref)} style={{ color: 'inherit', fontWeight: 500, textDecoration: 'underline', textUnderlineOffset: '2px' }}>
-                      {t.calloutLink}
+                      {sinFlecha(t.calloutLink)} <Arrow/>
                     </Link>
                   </p>
                 </div>
@@ -117,7 +118,7 @@ export default async function AsistenciaDeViajePage({ params }: PageProps<'/[lan
                       <li key={r.href}>
                         <Link href={lp(lang, r.href)} className="docs-related-link">
                           <span>{r.label}</span>
-                          <span className="docs-related-arr" aria-hidden="true">›</span>
+                          <Arrow className="docs-related-arr"/>
                         </Link>
                       </li>
                     ))}

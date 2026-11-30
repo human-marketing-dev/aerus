@@ -9,6 +9,7 @@ import { isLang, lp } from '@/lib/i18n'
 import { getPage } from '@/lib/content'
 import { seoMetadata } from '@/lib/seo'
 import defaults from '@/content/pages/ayuda-documentos'
+import Arrow from '@/components/Arrow'
 
 const PATH = '/ayuda/documentos-para-viajar/'
 
@@ -92,7 +93,7 @@ export default async function DocumentosPage({ params }: PageProps<'/[lang]/ayud
                       <li key={r.href}>
                         <Link href={lp(lang, r.href)} className="docs-related-link">
                           <span>{r.label}</span>
-                          <span className="docs-related-arr" aria-hidden="true">›</span>
+                          <Arrow className="docs-related-arr"/>
                         </Link>
                       </li>
                     ))}

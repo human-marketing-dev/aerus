@@ -4,12 +4,12 @@ import Newsletter from '@/components/Newsletter'
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import { Fragment } from 'react'
-import { Icon } from '@/components/icons'
 import { notFound } from 'next/navigation'
 import { isLang, lp } from '@/lib/i18n'
 import { getPage } from '@/lib/content'
 import { seoMetadata } from '@/lib/seo'
 import defaults from '@/content/pages/nosotros'
+import Arrow from '@/components/Arrow'
 
 const PATH = '/nosotros/'
 
@@ -136,7 +136,7 @@ export default async function NosotrosPage({ params }: PageProps<'/[lang]/nosotr
               </p>
             </div>
             <Link href={lp(lang, t.flotaHref)} className="nos-flota-link">
-              {t.flotaLink} <Icon name="arrow-right" size={14} />
+              {t.flotaLink} <Arrow/>
             </Link>
           </div>
         </section>

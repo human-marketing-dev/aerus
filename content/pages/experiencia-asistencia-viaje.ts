@@ -80,7 +80,7 @@ const es: AsistenciaViajeContent = {
   ],
   callout:
     'Para requerimientos especiales (menores no acompañados, oxígeno médico, animales de servicio) es obligatorio notificar con al menos 48 horas de anticipación.',
-  calloutLink: 'Ver requerimientos especiales →',
+  calloutLink: 'Ver requerimientos especiales',
   calloutHref: '/ayuda/requerimientos-especiales/',
   canalesTitle: 'Canales de atención',
   canales: [
@@ -152,7 +152,7 @@ const en: AsistenciaViajeContent = {
   ],
   callout:
     'For special assistance requests (unaccompanied minors, medical oxygen, service animals), you must notify us at least 48 hours in advance.',
-  calloutLink: 'View special assistance →',
+  calloutLink: 'View special assistance',
   calloutHref: '/ayuda/requerimientos-especiales/',
   canalesTitle: 'Contact channels',
   canales: [

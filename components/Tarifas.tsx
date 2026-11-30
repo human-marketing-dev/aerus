@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { Icon } from './icons'
 import { lp, type Lang } from '@/lib/i18n'
 import type { InicioContent } from '@/content/pages/inicio'
+import Arrow from '@/components/Arrow'
 
 // Sección "Tarifas" del home. Contenido: Sanity → Inicio → Secciones → Tarifas.
 export default function Tarifas({ lang, t: tr }: { lang: Lang; t: InicioContent['tarifas'] }) {
@@ -41,9 +42,6 @@ export default function Tarifas({ lang, t: tr }: { lang: Lang; t: InicioContent[
         <div className="panel">
           <div className="visual">
             <div className="topline">
-              <div className="ticker">
-                {tr.etiquetaTarifa} · {String(active + 1).padStart(2, '0')} {tr.etiquetaDe} {String(tarifas.length).padStart(2, '0')}
-              </div>
               <img src="/logo-symbol-green.svg" alt="" style={{ height: 28 }}/>
             </div>
             <div>
@@ -70,7 +68,7 @@ export default function Tarifas({ lang, t: tr }: { lang: Lang; t: InicioContent[
               </div>
             ))}
             <div className="cta-row">
-              <Link href={lp(lang, tr.reservarHref)} className="btn btn-primary">{tr.reservar} {t.nombre} <span className="ar"></span></Link>
+              <Link href={lp(lang, tr.reservarHref)} className="btn btn-primary">{tr.reservar} {t.nombre} <Arrow/></Link>
               <Link href={lp(lang, tr.compararHref)} className="btn btn-outline">{tr.comparar}</Link>
             </div>
           </div>

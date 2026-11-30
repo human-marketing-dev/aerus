@@ -14,7 +14,7 @@ export type InicioContent = {
   marca: { texto: string }
   tarifas: {
     eyebrow: string; titulo: string; tituloAcento: string; intro: string
-    etiquetaTarifa: string; etiquetaDe: string; incluye: string
+    incluye: string
     reservar: string; reservarHref: string; comparar: string; compararHref: string
     planes: {
       nombre: string; icono: string; tagline: string; descripcion: string
@@ -147,8 +147,6 @@ const es: InicioContent = {
     titulo: 'Nos acoplamos a ',
     tituloAcento: 'tus necesidades.',
     intro: 'En Aerus contamos con tres modalidades de tarifas aéreas para que elijas la que mejor se adapte a tu viaje — ya sea de negocios o placer. Compáralas y vuela como prefieras.',
-    etiquetaTarifa: 'TARIFA',
-    etiquetaDe: 'DE',
     incluye: 'Lo que incluye',
     reservar: 'Reservar Aerus',
     reservarHref: '/reservar/',
@@ -381,7 +379,7 @@ const es: InicioContent = {
     tituloAcento: 'prefieras.',
     seguro: 'Conexión segura · PCI DSS · Certificado SSL · 3D Secure activado.',
     problema: '¿Problemas con tu pago?',
-    soporte: 'Atención a clientes 24/7 →',
+    soporte: 'Atención a clientes 24/7',
     soporteHref: '/ayuda/contacto/',
     grupos: [
       {
@@ -687,8 +685,6 @@ const en: InicioContent = {
     titulo: 'We adapt to ',
     tituloAcento: 'your needs.',
     intro: 'Aerus offers three fare options so you can choose the one that best fits your trip — business or leisure. Compare them and fly your way.',
-    etiquetaTarifa: 'FARE',
-    etiquetaDe: 'OF',
     incluye: 'What’s included',
     reservar: 'Book Aerus',
     reservarHref: '/reservar/',
@@ -921,7 +917,7 @@ const en: InicioContent = {
     tituloAcento: 'you prefer.',
     seguro: 'Secure connection · PCI DSS · SSL certificate · 3D Secure enabled.',
     problema: 'Having trouble with your payment?',
-    soporte: '24/7 customer service →',
+    soporte: '24/7 customer service',
     soporteHref: '/ayuda/contacto/',
     grupos: [
       {

@@ -9,6 +9,7 @@ import { isLang, lp } from '@/lib/i18n'
 import { getPage } from '@/lib/content'
 import { seoMetadata } from '@/lib/seo'
 import defaults from '@/content/pages/mro-radios-instrumentos'
+import Arrow from '@/components/Arrow'
 
 const PATH = '/mro/radios-instrumentos/'
 
@@ -107,7 +108,7 @@ export default async function RadiosInstrumentosPage({ params }: PageProps<'/[la
                       <li key={o.href}>
                         <Link href={lp(lang, o.href)} className="docs-related-link">
                           <span>{o.label}</span>
-                          <span className="docs-related-arr" aria-hidden="true">›</span>
+                          <Arrow className="docs-related-arr"/>
                         </Link>
                       </li>
                     ))}

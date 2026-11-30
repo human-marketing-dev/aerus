@@ -11,6 +11,7 @@ import { seoMetadata } from '@/lib/seo'
 import { redirectIfConfigured } from '@/lib/redirects'
 import { fill, getPlantilla } from '@/lib/plantillas'
 import defaults from '@/content/pages/plantilla-ruta'
+import Arrow from '@/components/Arrow'
 
 // Textos genéricos de interfaz (no se editan en Sanity)
 const UI = {
@@ -69,7 +70,7 @@ export default async function RutaPage({ params }: PageProps<'/[lang]/rutas/[rut
 
             <div className="ruta-hero-codes">
               <span className="ruta-iata">{r.iataOrigen}</span>
-              <span className="ruta-arrow" aria-hidden="true" />
+              <Arrow className="arrow--ruta"/>
               <span className="ruta-iata">{r.iataDestino}</span>
             </div>
 
@@ -177,7 +178,7 @@ export default async function RutaPage({ params }: PageProps<'/[lang]/rutas/[rut
                     </div>
                     <div className="ruta-aeropuertos-sep" aria-hidden="true">
                       <span />
-                      <Icon name="arrow-right" size={16} stroke={1.5} />
+                      <Arrow/>
                       <span />
                     </div>
                     <div className="ruta-aeropuerto-card">
@@ -263,7 +264,7 @@ export default async function RutaPage({ params }: PageProps<'/[lang]/rutas/[rut
                         <li key={c.href}>
                           <Link href={lp(lang, c.href)} className="docs-related-link">
                             <span>{c.label}</span>
-                            <span className="docs-related-arr" aria-hidden="true">›</span>
+                            <Arrow className="docs-related-arr"/>
                           </Link>
                         </li>
                       ))}
@@ -278,7 +279,7 @@ export default async function RutaPage({ params }: PageProps<'/[lang]/rutas/[rut
                       <li key={l.href}>
                         <Link href={lp(lang, l.href)} className="docs-related-link">
                           <span>{l.label}</span>
-                          <span className="docs-related-arr" aria-hidden="true">›</span>
+                          <Arrow className="docs-related-arr"/>
                         </Link>
                       </li>
                     ))}

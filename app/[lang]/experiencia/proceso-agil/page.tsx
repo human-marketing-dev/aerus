@@ -9,6 +9,7 @@ import { isLang, lp } from '@/lib/i18n'
 import { getPage } from '@/lib/content'
 import { seoMetadata } from '@/lib/seo'
 import defaults from '@/content/pages/experiencia-proceso-agil'
+import Arrow from '@/components/Arrow'
 
 const PATH = '/experiencia/proceso-agil/'
 
@@ -120,7 +121,7 @@ export default async function ProcesoAgilPage({ params }: PageProps<'/[lang]/exp
                       <li key={s.href}>
                         <Link href={lp(lang, s.href)} className="docs-related-link">
                           <span>{s.label}</span>
-                          <span className="docs-related-arr" aria-hidden="true">›</span>
+                          <Arrow className="docs-related-arr"/>
                         </Link>
                       </li>
                     ))}

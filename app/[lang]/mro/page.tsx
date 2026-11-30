@@ -9,6 +9,7 @@ import { isLang, lp } from '@/lib/i18n'
 import { getPage } from '@/lib/content'
 import { seoMetadata } from '@/lib/seo'
 import defaults from '@/content/pages/mro'
+import Arrow from '@/components/Arrow'
 
 const PATH = '/mro/'
 
@@ -51,7 +52,7 @@ export default async function MroPage({ params }: PageProps<'/[lang]/mro'>) {
                   <p className="mro-servicio-titulo">{s.titulo}</p>
                   <p className="mro-servicio-desc">{s.descripcion}</p>
                   <span className="mro-servicio-arr" aria-hidden="true">
-                    {t.verMas} <Icon name="arrow-right" size={13} />
+                    {t.verMas} <Arrow/>
                   </span>
                 </Link>
               ))}

@@ -6,6 +6,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { getAllPosts, formatFecha, type BlogPost } from '@/lib/blog-data'
 import { alternates, isLang, lp, type Lang } from '@/lib/i18n'
+import Arrow from '@/components/Arrow'
 
 const PATH = '/blog/'
 
@@ -57,7 +58,7 @@ function PostCard({ post, lang }: { post: BlogPost; lang: Lang }) {
       <p className="blog-card-extracto">{post.extracto}</p>
       <Link href={lp(lang, `/blog/${post.slug}/`)} className="blog-card-link">
         {T[lang].readMore}
-        <span aria-hidden="true"> →</span>
+        <Arrow/>
       </Link>
     </article>
   )

@@ -11,6 +11,7 @@ import { getPage } from '@/lib/content'
 import { seoMetadata } from '@/lib/seo'
 import { fill } from '@/lib/plantillas'
 import defaults, { type RutasContent } from '@/content/pages/rutas'
+import Arrow from '@/components/Arrow'
 
 const PATH = '/rutas/'
 
@@ -45,16 +46,16 @@ export default async function RutasPage({ params }: PageProps<'/[lang]/rutas'>) 
             <p className="section-intro" style={{ color: 'rgba(255,255,255,0.60)' }}>
               {fill(t.intro, { n: rutas.length })}
             </p>
-            <div className="rutas-hero-stats">
-              <span className="rutas-hero-stat">
+            <div className="hero-stats">
+              <span className="hero-stat">
                 <strong>{rutas.length}</strong> {t.statDirect}
               </span>
-              <span className="rutas-hero-sep" aria-hidden="true" />
-              <span className="rutas-hero-stat">
+              <span className="hero-stat-sep" aria-hidden="true" />
+              <span className="hero-stat">
                 <strong>{internacionales.length}</strong> {t.statIntl}
               </span>
-              <span className="rutas-hero-sep" aria-hidden="true" />
-              <span className="rutas-hero-stat">
+              <span className="hero-stat-sep" aria-hidden="true" />
+              <span className="hero-stat">
                 <strong>{nacionales.length}</strong> {t.statDomestic}
               </span>
             </div>
@@ -129,7 +130,7 @@ function RutaCard({ r, lang, t, dark = false }: { r: RutaData; lang: Lang; t: Ru
         {r.esInternacional && <span className="ruta-card-intl">{t.intlBadge}</span>}
       </div>
       <span className="ruta-card-cta" aria-hidden="true">
-        {t.seeRoute} <Icon name="arrow-right" size={13} />
+        {t.seeRoute} <Arrow/>
       </span>
     </Link>
   )

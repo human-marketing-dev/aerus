@@ -9,6 +9,7 @@ import { isLang, lp } from '@/lib/i18n'
 import { getPage } from '@/lib/content'
 import { seoMetadata } from '@/lib/seo'
 import defaults from '@/content/pages/ayuda-mascotas'
+import Arrow, { sinFlecha } from '@/components/Arrow'
 
 const PATH = '/ayuda/viajar-con-mascota/'
 
@@ -67,7 +68,7 @@ export default async function ViajarConMascotaPage({ params }: PageProps<'/[lang
                   <p>
                     {t.serviceRefA}<strong>{t.serviceRefStrong}</strong>{t.serviceRefB}{' '}
                     <Link href={lp(lang, t.serviceRefHref)}>
-                      {t.serviceRefLink}
+                      {sinFlecha(t.serviceRefLink)} <Arrow/>
                     </Link>
                   </p>
                 </div>
@@ -136,7 +137,7 @@ export default async function ViajarConMascotaPage({ params }: PageProps<'/[lang
                       <li key={r.href}>
                         <Link href={lp(lang, r.href)} className="docs-related-link">
                           <span>{r.label}</span>
-                          <span className="docs-related-arr" aria-hidden="true">›</span>
+                          <Arrow className="docs-related-arr"/>
                         </Link>
                       </li>
                     ))}

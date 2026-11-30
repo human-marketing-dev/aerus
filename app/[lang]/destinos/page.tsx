@@ -10,6 +10,7 @@ import { getPage } from '@/lib/content'
 import { seoMetadata } from '@/lib/seo'
 import { plural } from '@/lib/plantillas'
 import defaults from '@/content/pages/destinos'
+import Arrow, { sinFlecha } from '@/components/Arrow'
 
 const PATH = '/destinos/'
 
@@ -51,18 +52,18 @@ export default async function DestinosPage({ params }: PageProps<'/[lang]/destin
             <p className="section-intro destinos-intro">
               {t.intro}
             </p>
-            <div className="destinos-hero-stats">
-              <span className="destinos-stat">
+            <div className="hero-stats">
+              <span className="hero-stat">
                 <strong>{totalDestinos}</strong> {t.statDestinations}
               </span>
-              <span className="destinos-stat-sep" aria-hidden="true" />
-              <span className="destinos-stat">
+              <span className="hero-stat-sep" aria-hidden="true" />
+              <span className="hero-stat">
                 <strong>{hubs.length}</strong> {t.statHubs}
               </span>
               {totalIntl > 0 && (
                 <>
-                  <span className="destinos-stat-sep" aria-hidden="true" />
-                  <span className="destinos-stat">
+                  <span className="hero-stat-sep" aria-hidden="true" />
+                  <span className="hero-stat">
                     <strong>{totalIntl}</strong> {totalIntl !== 1 ? t.statIntlOther : t.statIntlOne}
                   </span>
                 </>
@@ -91,7 +92,7 @@ export default async function DestinosPage({ params }: PageProps<'/[lang]/destin
                       {directRoutes(d.rutas.length)}
                     </span>
                     <span className="dest-hub-card-cta" aria-hidden="true">
-                      {t.seeFlights}
+                      {sinFlecha(t.seeFlights)} <Arrow/>
                     </span>
                   </div>
                 </Link>

@@ -7,6 +7,7 @@ import BookingWidget from './BookingWidget'
 import BookingSearch from './BookingSearch'
 import { lp, type Lang } from '@/lib/i18n'
 import type { InicioContent } from '@/content/pages/inicio'
+import Arrow from '@/components/Arrow'
 
 // Banners del hero: Sanity → Inicio → Banners (imagen de escritorio, imagen de celular
 // opcional, imagen en inglés opcional, enlace). Cada banner trae su información dentro de la
@@ -104,7 +105,7 @@ function BookingBar({ lang, trip, setTrip }: BookingBarProps) {
         </div>
 
         <button className="booking-h-submit">
-          {t.search} <span className="ar"/>
+          {t.search} <Arrow/>
         </button>
       </div>
     </div>
@@ -187,8 +188,8 @@ export default function Hero({ lang, banners }: { lang: Lang; banners: HeroBanne
               <strong>{String(idx + 1).padStart(2, '0')}</strong> / {String(total).padStart(2, '0')}
             </div>
             <div className="nav-arrows">
-              <button onClick={prev} aria-label={t.prev}><Icon name="arrow-left" size={18}/></button>
-              <button onClick={next} aria-label={t.next}><Icon name="arrow-right" size={18}/></button>
+              <button onClick={prev} aria-label={t.prev}><Arrow dir="left"/></button>
+              <button onClick={next} aria-label={t.next}><Arrow/></button>
             </div>
           </div>
         </div>

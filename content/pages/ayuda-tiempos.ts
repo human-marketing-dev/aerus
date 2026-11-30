@@ -81,7 +81,7 @@ const es: AyudaTiemposContent = {
     { texto: 'Haz tu check-in en línea desde 24 horas antes para reducir el tiempo en mostrador y poder ir directo a controles de seguridad.', linkLabel: '', linkHref: '' },
     {
       texto: 'Ten tu identificación y documentos de viaje listos antes de llegar a los filtros de seguridad.',
-      linkLabel: 'Ver documentos requeridos →',
+      linkLabel: 'Ver documentos requeridos',
       linkHref: '/ayuda/documentos-para-viajar/',
     },
     { texto: 'Si viajas con mascota, equipaje especial o requerimientos de asistencia, presenta 30 minutos adicionales a los tiempos indicados.', linkLabel: '', linkHref: '' },
@@ -134,7 +134,7 @@ const en: AyudaTiemposContent = {
     { texto: 'Check in online starting 24 hours before your flight to spend less time at the counter and go straight to security screening.', linkLabel: '', linkHref: '' },
     {
       texto: 'Have your ID and travel documents ready before you reach the security checkpoint.',
-      linkLabel: 'See required documents →',
+      linkLabel: 'See required documents',
       linkHref: '/ayuda/documentos-para-viajar/',
     },
     { texto: 'If you’re traveling with a pet, special baggage or assistance needs, arrive 30 minutes earlier than the times shown.', linkLabel: '', linkHref: '' },

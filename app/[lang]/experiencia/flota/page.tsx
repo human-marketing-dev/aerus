@@ -10,6 +10,7 @@ import { isLang, lp } from '@/lib/i18n'
 import { getPage } from '@/lib/content'
 import { seoMetadata } from '@/lib/seo'
 import defaults from '@/content/pages/experiencia-flota'
+import Arrow from '@/components/Arrow'
 
 const PATH = '/experiencia/flota/'
 
@@ -118,7 +119,7 @@ export default async function FlotaPage({ params }: PageProps<'/[lang]/experienc
                       <li key={r.href}>
                         <Link href={lp(lang, r.href)} className="docs-related-link">
                           <span>{r.label}</span>
-                          <span className="docs-related-arr" aria-hidden="true">›</span>
+                          <Arrow className="docs-related-arr"/>
                         </Link>
                       </li>
                     ))}

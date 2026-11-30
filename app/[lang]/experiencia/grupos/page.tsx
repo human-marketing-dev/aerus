@@ -9,6 +9,7 @@ import { isLang, lp } from '@/lib/i18n'
 import { getPage } from '@/lib/content'
 import { seoMetadata } from '@/lib/seo'
 import defaults from '@/content/pages/experiencia-grupos'
+import Arrow from '@/components/Arrow'
 
 const PATH = '/experiencia/grupos/'
 
@@ -135,7 +136,7 @@ export default async function GruposPage({ params }: PageProps<'/[lang]/experien
                       <li key={r.href}>
                         <Link href={lp(lang, r.href)} className="docs-related-link">
                           <span>{r.label}</span>
-                          <span className="docs-related-arr" aria-hidden="true">›</span>
+                          <Arrow className="docs-related-arr"/>
                         </Link>
                       </li>
                     ))}
