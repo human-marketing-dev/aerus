@@ -51,7 +51,7 @@ export default async function FlightPassContactoPage({ params }: PageProps<'/[la
               <span aria-hidden="true"> › </span>
               <span aria-current="page">{t.crumb}</span>
             </nav>
-            <div className="eyebrow" style={{ color: 'var(--aerus-spring-green)' }}>{t.eyebrow}</div>
+            <div className="eyebrow eyebrow--verde">{t.eyebrow}</div>
             <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
               {t.titleA}<span className="accent">{t.titleAccent}</span>
             </h1>
@@ -72,7 +72,7 @@ export default async function FlightPassContactoPage({ params }: PageProps<'/[la
                       <Icon name="mail" size={20} stroke={1.5} />
                     </div>
                     <div>
-                      <p className="docs-subtitulo">{t.datosSub}</p>
+                      <p className="eyebrow">{t.datosSub}</p>
                       <h2 className="docs-h2">{t.datosTitulo}</h2>
                     </div>
                   </div>
@@ -90,7 +90,7 @@ export default async function FlightPassContactoPage({ params }: PageProps<'/[la
                       <Icon name="support" size={20} stroke={1.5} />
                     </div>
                     <div>
-                      <p className="docs-subtitulo">{t.siguienteSub}</p>
+                      <p className="eyebrow">{t.siguienteSub}</p>
                       <h2 className="docs-h2">{t.siguienteTitulo}</h2>
                     </div>
                   </div>
@@ -121,7 +121,7 @@ export default async function FlightPassContactoPage({ params }: PageProps<'/[la
                     <Icon name="phone" size={15} stroke={1.5} />
                     {t.telefono}
                   </a>
-                  <p style={{ font: '400 12px/1.4 var(--font-body)', color: 'rgba(255,255,255,0.30)', margin: 0 }}>
+                  <p style={{ font: '400 12px/1.4 var(--font-body)', color: 'rgba(255,255,255,0.65)', margin: 0 }}>
                     {t.horario}
                   </p>
                 </div>

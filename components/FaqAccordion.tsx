@@ -10,7 +10,7 @@ export default function FaqAccordion({ categorias }: { categorias: FaqCategoria[
     <div className="faq-sections">
       {categorias.map((cat, ci) => (
         <div key={ci} className="faq-cat">
-          <h2 className="faq-cat-title">{cat.categoria}</h2>
+          <h2 className="eyebrow">{cat.categoria}</h2>
           <div className="faq-list" role="list">
             {cat.items.map((item, ii) => {
               const key = `${ci}-${ii}`

@@ -31,7 +31,7 @@ export default async function AyudaPage({ params }: PageProps<'/[lang]/ayuda'>) 
       <main>
         <section className="ayuda-hero">
           <div className="container ayuda-hero-inner">
-            <div className="eyebrow" style={{ color: 'var(--aerus-spring-green)' }}>
+            <div className="eyebrow eyebrow--verde">
               {t.eyebrow}
             </div>
             <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
@@ -53,7 +53,7 @@ export default async function AyudaPage({ params }: PageProps<'/[lang]/ayuda'>) 
           <div className="container">
             <div className="ayuda-cats-header">
               <div className="eyebrow">{t.catsEyebrow}</div>
-              <h2 className="section-headline" style={{ fontSize: 36 }}>
+              <h2 className="section-headline">
                 {t.catsTitle}
               </h2>
             </div>
@@ -79,7 +79,7 @@ export default async function AyudaPage({ params }: PageProps<'/[lang]/ayuda'>) 
         <section className="ayuda-contact-strip">
           <div className="container ayuda-contact-inner">
             <div className="ayuda-contact-copy">
-              <div className="eyebrow" style={{ color: 'var(--aerus-spring-green)' }}>{t.contactEyebrow}</div>
+              <div className="eyebrow eyebrow--verde">{t.contactEyebrow}</div>
               <p className="ayuda-contact-text">
                 {t.contactText}
               </p>

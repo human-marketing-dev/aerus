@@ -49,7 +49,7 @@ export default async function ContactoPage({ params }: PageProps<'/[lang]/ayuda/
               <span aria-hidden="true"> › </span>
               <span aria-current="page">{t.crumb}</span>
             </nav>
-            <div className="eyebrow" style={{ color: 'var(--aerus-spring-green)' }}>
+            <div className="eyebrow eyebrow--verde">
               {t.eyebrow}
             </div>
             <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>

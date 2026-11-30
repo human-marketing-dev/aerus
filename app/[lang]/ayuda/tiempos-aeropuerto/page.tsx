@@ -45,7 +45,7 @@ export default async function TiemposAeropuertoPage({ params }: PageProps<'/[lan
               <span aria-hidden="true"> › </span>
               <span aria-current="page">{tx.crumb}</span>
             </nav>
-            <div className="eyebrow" style={{ color: 'var(--aerus-spring-green)' }}>{tx.eyebrow}</div>
+            <div className="eyebrow eyebrow--verde">{tx.eyebrow}</div>
             <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
               {tx.titleA} <span className="accent">{tx.titleB}</span>
             </h1>
@@ -112,7 +112,7 @@ export default async function TiemposAeropuertoPage({ params }: PageProps<'/[lan
                   <Icon name="check" size={20} stroke={1.5} />
                 </div>
                 <div>
-                  <p className="docs-subtitulo">{tx.tipsEyebrow}</p>
+                  <p className="eyebrow">{tx.tipsEyebrow}</p>
                   <h2 className="docs-h2">{tx.tipsTitle}</h2>
                 </div>
               </div>

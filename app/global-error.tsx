@@ -36,9 +36,9 @@ export default function GlobalError({
             <button
               onClick={unstable_retry}
               style={{
-                padding: '12px 24px', borderRadius: 8, border: 'none',
+                padding: '12px 24px', borderRadius: 2, border: 'none',
                 background: '#AEF821', color: '#0C2626',
-                fontSize: 14, fontWeight: 600, cursor: 'pointer',
+                fontSize: 14, fontWeight: 700, cursor: 'pointer',
               }}
             >
               Intentar de nuevo
@@ -46,7 +46,7 @@ export default function GlobalError({
             <a
               href="/"
               style={{
-                padding: '12px 24px', borderRadius: 8,
+                padding: '12px 24px', borderRadius: 2,
                 border: '1px solid rgba(255,255,255,0.25)',
                 color: '#FFFFFF', fontSize: 14, fontWeight: 500,
                 textDecoration: 'none',
@@ -56,7 +56,7 @@ export default function GlobalError({
             </a>
           </div>
           {error.digest && (
-            <p style={{ marginTop: 32, fontSize: 11, color: 'rgba(255,255,255,0.30)', fontFamily: 'monospace' }}>
+            <p style={{ marginTop: 32, fontSize: 11, color: 'rgba(255,255,255,0.65)', fontFamily: 'monospace' }}>
               {error.digest}
             </p>
           )}

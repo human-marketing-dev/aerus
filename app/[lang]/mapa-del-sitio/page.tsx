@@ -214,7 +214,7 @@ export default async function MapaDelSitioPage({ params }: PageProps<'/[lang]/ma
       <main>
         <section className="sitemap-hero">
           <div className="container">
-            <div className="eyebrow" style={{ color: 'var(--aerus-spring-green)' }}>{t.eyebrow}</div>
+            <div className="eyebrow eyebrow--verde">{t.eyebrow}</div>
             <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
               {t.title}
             </h1>

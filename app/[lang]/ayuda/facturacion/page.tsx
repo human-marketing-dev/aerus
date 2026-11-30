@@ -45,7 +45,7 @@ export default async function FacturacionPage({ params }: PageProps<'/[lang]/ayu
               <span aria-hidden="true"> › </span>
               <span aria-current="page">{t.crumb}</span>
             </nav>
-            <div className="eyebrow" style={{ color: 'var(--aerus-spring-green)' }}>{t.eyebrow}</div>
+            <div className="eyebrow eyebrow--verde">{t.eyebrow}</div>
             <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
               {t.titleA} <span className="accent">{t.titleB}</span>
             </h1>

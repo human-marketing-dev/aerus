@@ -52,7 +52,7 @@ export default async function PrensaPage({ params }: PageProps<'/[lang]/nosotros
               <span aria-hidden="true"> › </span>
               <span aria-current="page">{t.crumb}</span>
             </nav>
-            <div className="eyebrow" style={{ color: 'var(--aerus-spring-green)' }}>{t.eyebrow}</div>
+            <div className="eyebrow eyebrow--verde">{t.eyebrow}</div>
             <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
               {t.titleA} <span className="accent">{t.titleAccent}</span>
             </h1>
@@ -74,7 +74,7 @@ export default async function PrensaPage({ params }: PageProps<'/[lang]/nosotros
                       <Icon name="plane" size={20} stroke={1.5} />
                     </div>
                     <div>
-                      <p className="docs-subtitulo">{t.factSub}</p>
+                      <p className="eyebrow">{t.factSub}</p>
                       <h2 className="docs-h2">{t.factTitle}</h2>
                     </div>
                   </div>
@@ -97,7 +97,7 @@ export default async function PrensaPage({ params }: PageProps<'/[lang]/nosotros
                       <Icon name="pin" size={20} stroke={1.5} />
                     </div>
                     <div>
-                      <p className="docs-subtitulo">{t.rutasSub}</p>
+                      <p className="eyebrow">{t.rutasSub}</p>
                       <h2 className="docs-h2">{t.rutasTitle}</h2>
                     </div>
                   </div>
@@ -122,7 +122,7 @@ export default async function PrensaPage({ params }: PageProps<'/[lang]/nosotros
                       <Icon name="luggage" size={20} stroke={1.5} />
                     </div>
                     <div>
-                      <p className="docs-subtitulo">{t.kitSub}</p>
+                      <p className="eyebrow">{t.kitSub}</p>
                       <h2 className="docs-h2">{t.kitTitle}</h2>
                     </div>
                   </div>

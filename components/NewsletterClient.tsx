@@ -10,13 +10,12 @@ export default function NewsletterClient({ t }: { t: ConfiguracionContent['bolet
   const [sent, setSent] = useState(false)
   return (
     <section className="cta-newsletter section-pad">
-      <Icon name="x-deco" size={80} className="x a"/>
       <div className="container inner">
         <div>
           <div className="eyebrow">{t.eyebrow}</div>
           <h2>
             {t.titulo}
-            <span className="stroke">{t.tituloContorno}</span>
+            <span className="stroke text-outline">{t.tituloContorno}</span>
           </h2>
           <p>{t.texto}</p>
           <form onSubmit={(e) => { e.preventDefault(); setSent(true) }}>
@@ -40,7 +39,7 @@ export default function NewsletterClient({ t }: { t: ConfiguracionContent['bolet
         </div>
         <div className="visual" aria-hidden="true">
           <div className="conn">
-            <span>{t.visual1}</span>
+            <span className="text-outline">{t.visual1}</span>
             <span className="solid">{t.visual2}</span>
           </div>
         </div>

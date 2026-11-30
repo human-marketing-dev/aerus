@@ -277,7 +277,7 @@ export default function RoutesMapInteractive({ lang, t, cities, routes }: Props)
     <section className="rmi section-pad" id="mapa-interactivo">
       <div className="rmi-inner">
         <div className="rmi-copy">
-          <div className="eyebrow" style={{ color: 'var(--aerus-spring-green)' }}>{t.eyebrow}</div>
+          <div className="eyebrow eyebrow--verde">{t.eyebrow}</div>
           <h2 className="section-headline rmi-headline">
             {t.titulo}<span className="em">{t.tituloAcento}</span>
           </h2>

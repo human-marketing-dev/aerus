@@ -45,7 +45,7 @@ export default async function CotizacionMroPage({ params }: PageProps<'/[lang]/m
               <span aria-hidden="true"> › </span>
               <span aria-current="page">{t.crumb}</span>
             </nav>
-            <div className="eyebrow" style={{ color: 'var(--aerus-spring-green)' }}>{t.eyebrow}</div>
+            <div className="eyebrow eyebrow--verde">{t.eyebrow}</div>
             <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
               {t.titlePre}<span className="accent">{t.titleAccent}</span>
             </h1>
@@ -83,7 +83,7 @@ export default async function CotizacionMroPage({ params }: PageProps<'/[lang]/m
                       <Icon name="check" size={20} stroke={1.5} />
                     </div>
                     <div>
-                      <p className="docs-subtitulo">{t.datosSubtitle}</p>
+                      <p className="eyebrow">{t.datosSubtitle}</p>
                       <h2 className="docs-h2">{t.datosTitle}</h2>
                     </div>
                   </div>

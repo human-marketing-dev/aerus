@@ -39,7 +39,7 @@ export default async function RutasPage({ params }: PageProps<'/[lang]/rutas'>) 
         {/* ── Hero ── */}
         <section className="rutas-hero">
           <div className="container rutas-hero-inner">
-            <div className="eyebrow" style={{ color: 'var(--aerus-spring-green)' }}>{t.eyebrow}</div>
+            <div className="eyebrow eyebrow--verde">{t.eyebrow}</div>
             <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
               {t.titleA}<span className="accent">{t.titleAccent}</span>
             </h1>
@@ -65,7 +65,7 @@ export default async function RutasPage({ params }: PageProps<'/[lang]/rutas'>) 
         {/* ── Rutas nacionales ── */}
         <section className="rutas-section">
           <div className="container">
-            <p className="rutas-section-label">{t.domestic}</p>
+            <p className="eyebrow">{t.domestic}</p>
             <div className="rutas-grid">
               {nacionales.map(r => (
                 <RutaCard key={r.slug} r={r} lang={lang} t={t} />
@@ -77,7 +77,7 @@ export default async function RutasPage({ params }: PageProps<'/[lang]/rutas'>) 
         {/* ── Rutas internacionales ── */}
         <section className="rutas-section rutas-section--dark">
           <div className="container">
-            <p className="rutas-section-label">{t.international}</p>
+            <p className="eyebrow eyebrow--verde">{t.international}</p>
             <div className="rutas-grid">
               {internacionales.map(r => (
                 <RutaCard key={r.slug} r={r} lang={lang} t={t} dark />
@@ -90,7 +90,7 @@ export default async function RutasPage({ params }: PageProps<'/[lang]/rutas'>) 
         <section className="rutas-viva-strip">
           <div className="container rutas-viva-inner">
             <div className="rutas-viva-text">
-              <p className="rutas-viva-label">{t.vivaLabel}</p>
+              <p className="eyebrow eyebrow--verde">{t.vivaLabel}</p>
               <p className="rutas-viva-titulo">{t.vivaTitle}</p>
               <p className="rutas-viva-desc">{t.vivaDesc}</p>
             </div>

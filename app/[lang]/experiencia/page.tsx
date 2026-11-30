@@ -32,7 +32,7 @@ export default async function ExperienciaPage({ params }: PageProps<'/[lang]/exp
       <main>
         <section className="exp-hero">
           <div className="container exp-hero-inner">
-            <div className="eyebrow" style={{ color: 'var(--aerus-spring-green)' }}>{t.heroEyebrow}</div>
+            <div className="eyebrow eyebrow--verde">{t.heroEyebrow}</div>
             <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
               {t.heroTitlePre}<span className="accent">{t.heroTitleAccent}</span>{t.heroTitlePost}
             </h1>
@@ -65,8 +65,8 @@ export default async function ExperienciaPage({ params }: PageProps<'/[lang]/exp
         <section className="exp-procesos-section">
           <div className="container">
             <div className="exp-procesos-header">
-              <div className="eyebrow" style={{ color: 'var(--aerus-spring-green)' }}>{t.procesosEyebrow}</div>
-              <h2 className="section-headline" style={{ color: 'var(--aerus-white)', margin: '12px 0 0' }}>
+              <div className="eyebrow eyebrow--verde">{t.procesosEyebrow}</div>
+              <h2 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
                 {t.procesosTitle}<em>{t.procesosTitleEm}</em>
               </h2>
             </div>
@@ -92,7 +92,7 @@ export default async function ExperienciaPage({ params }: PageProps<'/[lang]/exp
           <div className="container">
             <div className="exp-adicionales-header">
               <div className="eyebrow">{t.adicionalesEyebrow}</div>
-              <h2 className="section-headline" style={{ margin: '12px 0 0' }}>{t.adicionalesTitle}</h2>
+              <h2 className="section-headline">{t.adicionalesTitle}</h2>
             </div>
             <div className="exp-adicionales-grid">
               {t.serviciosAdicionales.map((s) => (

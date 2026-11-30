@@ -31,7 +31,7 @@ export default async function MroPage({ params }: PageProps<'/[lang]/mro'>) {
       <main>
         <section className="mro-hero">
           <div className="container mro-hero-inner">
-            <div className="eyebrow" style={{ color: 'var(--aerus-spring-green)' }}>{t.eyebrow}</div>
+            <div className="eyebrow eyebrow--verde">{t.eyebrow}</div>
             <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
               {t.titlePre}<span className="accent">{t.titleAccent}</span>
             </h1>

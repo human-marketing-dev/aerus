@@ -45,7 +45,7 @@ export default async function ProcesoAgilPage({ params }: PageProps<'/[lang]/exp
               <span aria-hidden="true"> › </span>
               <span aria-current="page">{t.crumb}</span>
             </nav>
-            <div className="eyebrow" style={{ color: 'var(--aerus-spring-green)' }}>{t.heroEyebrow}</div>
+            <div className="eyebrow eyebrow--verde">{t.heroEyebrow}</div>
             <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
               {t.heroTitlePre}<span className="accent">{t.heroTitleAccent}</span>
             </h1>
@@ -67,7 +67,7 @@ export default async function ProcesoAgilPage({ params }: PageProps<'/[lang]/exp
                       <Icon name="clock" size={20} stroke={1.5} />
                     </div>
                     <div>
-                      <p className="docs-subtitulo">{t.comparacionSubtitulo}</p>
+                      <p className="eyebrow">{t.comparacionSubtitulo}</p>
                       <h2 className="docs-h2">{t.comparacionTitle}</h2>
                     </div>
                   </div>
@@ -94,7 +94,7 @@ export default async function ProcesoAgilPage({ params }: PageProps<'/[lang]/exp
                       <Icon name="plane-takeoff" size={20} stroke={1.5} />
                     </div>
                     <div>
-                      <p className="docs-subtitulo">{t.pasosSubtitulo}</p>
+                      <p className="eyebrow">{t.pasosSubtitulo}</p>
                       <h2 className="docs-h2">{t.pasosTitle}</h2>
                     </div>
                   </div>

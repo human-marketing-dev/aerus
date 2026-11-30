@@ -81,7 +81,7 @@ export default async function BlogPage({ params }: PageProps<'/[lang]/blog'>) {
 
         <section className="blog-hero">
           <div className="container">
-            <div className="eyebrow" style={{ color: 'var(--aerus-spring-green)' }}>{t.eyebrow}</div>
+            <div className="eyebrow eyebrow--verde">{t.eyebrow}</div>
             <h1 className="blog-hero-headline">{t.title}</h1>
             <p className="blog-hero-intro">
               {t.intro}

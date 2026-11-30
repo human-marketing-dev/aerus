@@ -45,7 +45,7 @@ export default async function SeguroDeCancelacionPage({ params }: PageProps<'/[l
               <span aria-hidden="true"> › </span>
               <span aria-current="page">{t.crumb}</span>
             </nav>
-            <div className="eyebrow" style={{ color: 'var(--aerus-spring-green)' }}>{t.heroEyebrow}</div>
+            <div className="eyebrow eyebrow--verde">{t.heroEyebrow}</div>
             <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
               {t.heroTitlePre}<span className="accent">{t.heroTitleAccent}</span>
             </h1>
@@ -67,7 +67,7 @@ export default async function SeguroDeCancelacionPage({ params }: PageProps<'/[l
                       <Icon name="circle-check" size={20} stroke={1.5} />
                     </div>
                     <div>
-                      <p className="docs-subtitulo">{t.cubreSubtitulo}</p>
+                      <p className="eyebrow">{t.cubreSubtitulo}</p>
                       <h2 className="docs-h2">{t.cubreTitle}</h2>
                     </div>
                   </div>
@@ -83,7 +83,7 @@ export default async function SeguroDeCancelacionPage({ params }: PageProps<'/[l
                       <Icon name="x-mark" size={20} stroke={1.5} />
                     </div>
                     <div>
-                      <p className="docs-subtitulo">{t.noCubreSubtitulo}</p>
+                      <p className="eyebrow">{t.noCubreSubtitulo}</p>
                       <h2 className="docs-h2">{t.noCubreTitle}</h2>
                     </div>
                   </div>

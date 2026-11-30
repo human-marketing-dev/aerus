@@ -33,7 +33,7 @@ export default async function OnDemandPage({ params }: PageProps<'/[lang]/on-dem
         {/* Hero */}
         <section className="corp-hero">
           <div className="container corp-hero-inner">
-            <div className="eyebrow" style={{ color: 'var(--aerus-spring-green)' }}>{t.eyebrow}</div>
+            <div className="eyebrow eyebrow--verde">{t.eyebrow}</div>
             <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
               {t.titleA}<span className="accent">{t.titleAccent}</span>
             </h1>
@@ -66,7 +66,7 @@ export default async function OnDemandPage({ params }: PageProps<'/[lang]/on-dem
         {/* Ventajas strip */}
         <section className="corp-ventajas-section">
           <div className="container corp-ventajas-inner">
-            <p className="corp-ventajas-titulo">{t.ventajasTitulo}</p>
+            <p className="eyebrow eyebrow--verde">{t.ventajasTitulo}</p>
             <div className="corp-ventajas-grid">
               {t.ventajas.map((v) => (
                 <div key={v.texto} className="corp-ventaja-item">
@@ -82,7 +82,7 @@ export default async function OnDemandPage({ params }: PageProps<'/[lang]/on-dem
         <section className="corp-cta-section">
           <div className="container corp-cta-inner">
             <div>
-              <p className="corp-cta-eyebrow">{t.ctaEyebrow}</p>
+              <p className="eyebrow eyebrow--verde">{t.ctaEyebrow}</p>
               <p className="corp-cta-titulo">{t.ctaTitulo}</p>
             </div>
             <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', flexShrink: 0 }}>

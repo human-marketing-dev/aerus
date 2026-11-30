@@ -45,7 +45,7 @@ export default async function GruposPage({ params }: PageProps<'/[lang]/experien
               <span aria-hidden="true"> › </span>
               <span aria-current="page">{t.crumb}</span>
             </nav>
-            <div className="eyebrow" style={{ color: 'var(--aerus-spring-green)' }}>{t.heroEyebrow}</div>
+            <div className="eyebrow eyebrow--verde">{t.heroEyebrow}</div>
             <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
               {t.heroTitlePre}<span className="accent">{t.heroTitleAccent}</span>
             </h1>
@@ -67,7 +67,7 @@ export default async function GruposPage({ params }: PageProps<'/[lang]/experien
                       <Icon name="users" size={20} stroke={1.5} />
                     </div>
                     <div>
-                      <p className="docs-subtitulo">{t.tiposSubtitulo}</p>
+                      <p className="eyebrow">{t.tiposSubtitulo}</p>
                       <h2 className="docs-h2">{t.tiposTitle}</h2>
                     </div>
                   </div>
@@ -91,7 +91,7 @@ export default async function GruposPage({ params }: PageProps<'/[lang]/experien
                       <Icon name="check" size={20} stroke={1.5} />
                     </div>
                     <div>
-                      <p className="docs-subtitulo">{t.beneficiosSubtitulo}</p>
+                      <p className="eyebrow">{t.beneficiosSubtitulo}</p>
                       <h2 className="docs-h2">{t.beneficiosTitle}</h2>
                     </div>
                   </div>

@@ -45,7 +45,7 @@ export default async function NosotrosPage({ params }: PageProps<'/[lang]/nosotr
         {/* ── Hero ── */}
         <section className="nos-hero">
           <div className="nos-hero-inner">
-            <div className="eyebrow" style={{ color: 'var(--aerus-spring-green)' }}>{t.heroEyebrow}</div>
+            <div className="eyebrow eyebrow--verde">{t.heroEyebrow}</div>
             <h1 className="nos-hero-headline">
               <Lineas texto={t.heroHeadline} acento={t.heroHeadlineAccent} />
             </h1>
@@ -62,7 +62,7 @@ export default async function NosotrosPage({ params }: PageProps<'/[lang]/nosotr
         {/* ── Declaración ── */}
         <section className="nos-declaracion">
           <div className="nos-declaracion-inner">
-            <p className="nos-declaracion-label">{t.missionLabel}</p>
+            <p className="eyebrow eyebrow--verde">{t.missionLabel}</p>
             <blockquote className="nos-declaracion-quote">
               &quot;{t.missionQuote}{' '}<em>{t.missionQuoteAccent}</em>&quot;
             </blockquote>
@@ -87,7 +87,7 @@ export default async function NosotrosPage({ params }: PageProps<'/[lang]/nosotr
         <section className="nos-historia">
           <div className="nos-historia-inner">
             <div className="nos-historia-texto">
-              <p className="nos-historia-eyebrow">{t.historiaEyebrow}</p>
+              <p className="eyebrow">{t.historiaEyebrow}</p>
               <h2 className="nos-historia-titulo">
                 {t.historiaTitulo}
               </h2>
@@ -108,7 +108,7 @@ export default async function NosotrosPage({ params }: PageProps<'/[lang]/nosotr
         <section className="nos-valores">
           <div className="nos-valores-inner">
             <div className="nos-valores-header">
-              <p className="nos-valores-titulo">{t.valoresTitulo}</p>
+              <p className="eyebrow eyebrow--verde">{t.valoresTitulo}</p>
             </div>
             <div className="nos-valores-grid">
               {t.valores.map((v) => (
@@ -129,7 +129,7 @@ export default async function NosotrosPage({ params }: PageProps<'/[lang]/nosotr
         <section className="nos-flota-strip">
           <div className="nos-flota-inner">
             <div className="nos-flota-text">
-              <p className="nos-flota-label">{t.flotaLabel}</p>
+              <p className="eyebrow eyebrow--verde">{t.flotaLabel}</p>
               <p className="nos-flota-nombre">{t.flotaNombre}</p>
               <p className="nos-flota-specs">
                 {t.flotaSpecs}
@@ -145,7 +145,7 @@ export default async function NosotrosPage({ params }: PageProps<'/[lang]/nosotr
         <section className="nos-cta">
           <div className="nos-cta-inner">
             <div className="nos-cta-texto">
-              <p className="nos-cta-eyebrow">{t.ctaEyebrow}</p>
+              <p className="eyebrow">{t.ctaEyebrow}</p>
               <p className="nos-cta-titulo">{t.ctaTitulo}</p>
             </div>
             <div className="nos-cta-actions">

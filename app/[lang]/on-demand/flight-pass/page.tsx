@@ -46,7 +46,7 @@ export default async function FlightPassPage({ params }: PageProps<'/[lang]/on-d
               <span aria-hidden="true"> › </span>
               <span aria-current="page">{t.crumb}</span>
             </nav>
-            <div className="eyebrow" style={{ color: 'var(--aerus-spring-green)' }}>{t.eyebrow}</div>
+            <div className="eyebrow eyebrow--verde">{t.eyebrow}</div>
             <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
               {t.titleA}<span className="accent">{t.titleAccent}</span>
             </h1>
@@ -68,7 +68,7 @@ export default async function FlightPassPage({ params }: PageProps<'/[lang]/on-d
                       <Icon name="ticket" size={20} stroke={1.5} />
                     </div>
                     <div>
-                      <p className="docs-subtitulo">{t.beneficiosSub}</p>
+                      <p className="eyebrow">{t.beneficiosSub}</p>
                       <h2 className="docs-h2">{t.beneficiosTitulo}</h2>
                     </div>
                   </div>

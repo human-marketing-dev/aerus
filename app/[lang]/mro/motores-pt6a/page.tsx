@@ -45,7 +45,7 @@ export default async function MotoresPt6aPage({ params }: PageProps<'/[lang]/mro
               <span aria-hidden="true"> › </span>
               <span aria-current="page">{t.crumb}</span>
             </nav>
-            <div className="eyebrow" style={{ color: 'var(--aerus-spring-green)' }}>{t.eyebrow}</div>
+            <div className="eyebrow eyebrow--verde">{t.eyebrow}</div>
             <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
               {t.titlePre}<span className="accent">{t.titleAccent}</span>
             </h1>
@@ -67,7 +67,7 @@ export default async function MotoresPt6aPage({ params }: PageProps<'/[lang]/mro
                       <Icon name="plane" size={20} stroke={1.5} />
                     </div>
                     <div>
-                      <p className="docs-subtitulo">{t.serviciosSubtitle}</p>
+                      <p className="eyebrow">{t.serviciosSubtitle}</p>
                       <h2 className="docs-h2">{t.serviciosTitle}</h2>
                     </div>
                   </div>
@@ -88,7 +88,7 @@ export default async function MotoresPt6aPage({ params }: PageProps<'/[lang]/mro
                       <Icon name="check" size={20} stroke={1.5} />
                     </div>
                     <div>
-                      <p className="docs-subtitulo">{t.modelosSubtitle}</p>
+                      <p className="eyebrow">{t.modelosSubtitle}</p>
                       <h2 className="docs-h2">{t.modelosTitle}</h2>
                     </div>
                   </div>

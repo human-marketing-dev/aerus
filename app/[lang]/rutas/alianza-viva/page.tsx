@@ -56,7 +56,7 @@ export default async function AlianzaVivaPage({ params }: PageProps<'/[lang]/rut
               <span aria-hidden="true"> › </span>
               <span aria-current="page">{t.crumb}</span>
             </nav>
-            <div className="eyebrow" style={{ color: 'var(--aerus-spring-green)' }}>{t.eyebrow}</div>
+            <div className="eyebrow eyebrow--verde">{t.eyebrow}</div>
             <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
               {t.titleA}<span className="accent">{t.titleAccent}</span>
             </h1>
@@ -78,7 +78,7 @@ export default async function AlianzaVivaPage({ params }: PageProps<'/[lang]/rut
                       <Icon name="swap" size={20} stroke={1.5} />
                     </div>
                     <div>
-                      <p className="docs-subtitulo">{t.howSub}</p>
+                      <p className="eyebrow">{t.howSub}</p>
                       <h2 className="docs-h2">{t.howTitle}</h2>
                     </div>
                   </div>
@@ -102,7 +102,7 @@ export default async function AlianzaVivaPage({ params }: PageProps<'/[lang]/rut
                       <Icon name="pin" size={20} stroke={1.5} />
                     </div>
                     <div>
-                      <p className="docs-subtitulo">{t.hubsSub}</p>
+                      <p className="eyebrow">{t.hubsSub}</p>
                       <h2 className="docs-h2">{t.hubsTitle}</h2>
                     </div>
                   </div>
@@ -134,7 +134,7 @@ export default async function AlianzaVivaPage({ params }: PageProps<'/[lang]/rut
                       <Icon name="circle-check" size={20} stroke={1.5} />
                     </div>
                     <div>
-                      <p className="docs-subtitulo">{t.benefitsSub}</p>
+                      <p className="eyebrow">{t.benefitsSub}</p>
                       <h2 className="docs-h2">{t.benefitsTitle}</h2>
                     </div>
                   </div>

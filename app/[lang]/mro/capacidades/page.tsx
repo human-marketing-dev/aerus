@@ -45,7 +45,7 @@ export default async function CapacidadesPage({ params }: PageProps<'/[lang]/mro
               <span aria-hidden="true"> › </span>
               <span aria-current="page">{t.crumb}</span>
             </nav>
-            <div className="eyebrow" style={{ color: 'var(--aerus-spring-green)' }}>{t.eyebrow}</div>
+            <div className="eyebrow eyebrow--verde">{t.eyebrow}</div>
             <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
               {t.titlePre}<span className="accent">{t.titleAccent}</span>
             </h1>
@@ -67,7 +67,7 @@ export default async function CapacidadesPage({ params }: PageProps<'/[lang]/mro
                       <Icon name="shield" size={20} stroke={1.5} />
                     </div>
                     <div>
-                      <p className="docs-subtitulo">{t.certSubtitle}</p>
+                      <p className="eyebrow">{t.certSubtitle}</p>
                       <h2 className="docs-h2">{t.certTitle}</h2>
                     </div>
                   </div>
@@ -88,7 +88,7 @@ export default async function CapacidadesPage({ params }: PageProps<'/[lang]/mro
                       <Icon name="plane" size={20} stroke={1.5} />
                     </div>
                     <div>
-                      <p className="docs-subtitulo">{t.aeronavesSubtitle}</p>
+                      <p className="eyebrow">{t.aeronavesSubtitle}</p>
                       <h2 className="docs-h2">{t.aeronavesTitle}</h2>
                     </div>
                   </div>
@@ -108,7 +108,7 @@ export default async function CapacidadesPage({ params }: PageProps<'/[lang]/mro
                       <Icon name="check" size={20} stroke={1.5} />
                     </div>
                     <div>
-                      <p className="docs-subtitulo">{t.alcanceSubtitle}</p>
+                      <p className="eyebrow">{t.alcanceSubtitle}</p>
                       <h2 className="docs-h2">{t.alcanceTitle}</h2>
                     </div>
                   </div>

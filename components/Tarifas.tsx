@@ -46,7 +46,7 @@ export default function Tarifas({ lang, t: tr }: { lang: Lang; t: InicioContent[
             </div>
             <div>
               <div className="bigname">
-                <span>Aerus</span>
+                <span className="text-outline text-outline--on-dark">Aerus</span>
                 <strong>{t.nombre}</strong>
               </div>
               <div style={{ marginTop: 24, fontSize: 18, fontWeight: 500, color: '#A4FFCC', letterSpacing: '0.04em' }}>

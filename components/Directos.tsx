@@ -19,10 +19,6 @@ export default async function Directos({ lang, t }: { lang: Lang; t: InicioConte
 
   return (
     <section className="directos section-pad">
-      <Icon name="x-deco" size={56} className="x tl"/>
-      <Icon name="x-deco" size={56} className="x bl"/>
-      <Icon name="x-deco" size={56} className="x tr"/>
-      <Icon name="x-deco" size={56} className="x br"/>
       <div className="container grid">
         <div className="left">
           <div className="logo-wrap">

@@ -46,7 +46,7 @@ export default async function FlotaPage({ params }: PageProps<'/[lang]/experienc
               <span aria-hidden="true"> › </span>
               <span aria-current="page">{t.crumb}</span>
             </nav>
-            <div className="eyebrow" style={{ color: 'var(--aerus-spring-green)' }}>{t.heroEyebrow}</div>
+            <div className="eyebrow eyebrow--verde">{t.heroEyebrow}</div>
             <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
               {t.heroTitlePre}<span className="accent">{t.heroTitleAccent}</span>
             </h1>
@@ -78,7 +78,7 @@ export default async function FlotaPage({ params }: PageProps<'/[lang]/experienc
                       <Icon name="plane" size={20} stroke={1.5} />
                     </div>
                     <div>
-                      <p className="docs-subtitulo">{t.specsSubtitulo}</p>
+                      <p className="eyebrow">{t.specsSubtitulo}</p>
                       <h2 className="docs-h2">{t.specsTitle}</h2>
                     </div>
                   </div>

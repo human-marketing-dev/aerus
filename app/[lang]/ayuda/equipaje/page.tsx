@@ -48,7 +48,7 @@ export default async function EquipajePage({ params }: PageProps<'/[lang]/ayuda/
               <span aria-hidden="true"> › </span>
               <span aria-current="page">{t.crumb}</span>
             </nav>
-            <div className="eyebrow" style={{ color: 'var(--aerus-spring-green)' }}>{t.eyebrow}</div>
+            <div className="eyebrow eyebrow--verde">{t.eyebrow}</div>
             <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
               {t.titleA} <span className="accent">{t.titleB}</span>
             </h1>
@@ -63,7 +63,7 @@ export default async function EquipajePage({ params }: PageProps<'/[lang]/ayuda/
           <div className="container">
             <div className="eq-compare-eyebrow">
               <div className="eyebrow">{t.compareEyebrow}</div>
-              <h2 className="section-headline" style={{ fontSize: 32 }}>{t.compareTitle}</h2>
+              <h2 className="section-headline">{t.compareTitle}</h2>
             </div>
 
             {/* Desktop table */}
@@ -140,7 +140,7 @@ export default async function EquipajePage({ params }: PageProps<'/[lang]/ayuda/
                       <Icon name={sec.icono} size={20} stroke={1.5} />
                     </div>
                     <div>
-                      <p className="docs-subtitulo">{sec.subtitulo}</p>
+                      <p className="eyebrow">{sec.subtitulo}</p>
                       <h2 className="docs-h2">{sec.titulo}</h2>
                     </div>
                   </div>

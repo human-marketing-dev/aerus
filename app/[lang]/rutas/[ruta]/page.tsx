@@ -137,7 +137,7 @@ export default async function RutaPage({ params }: PageProps<'/[lang]/rutas/[rut
                       <Icon name="users" size={20} stroke={1.5} />
                     </div>
                     <div>
-                      <p className="docs-subtitulo">{t.passengerProfile}</p>
+                      <p className="eyebrow">{t.passengerProfile}</p>
                       <h2 className="docs-h2">{t.whoTravels}</h2>
                     </div>
                   </div>
@@ -151,7 +151,7 @@ export default async function RutaPage({ params }: PageProps<'/[lang]/rutas/[rut
                       <Icon name="plane-takeoff" size={20} stroke={1.5} />
                     </div>
                     <div>
-                      <p className="docs-subtitulo">{t.whyAerus}</p>
+                      <p className="eyebrow">{t.whyAerus}</p>
                       <h2 className="docs-h2">{t.difference}</h2>
                     </div>
                   </div>
@@ -165,7 +165,7 @@ export default async function RutaPage({ params }: PageProps<'/[lang]/rutas/[rut
                       <Icon name="pin" size={20} stroke={1.5} />
                     </div>
                     <div>
-                      <p className="docs-subtitulo">{t.flightInfo}</p>
+                      <p className="eyebrow">{t.flightInfo}</p>
                       <h2 className="docs-h2">{t.airports}</h2>
                     </div>
                   </div>
@@ -197,7 +197,7 @@ export default async function RutaPage({ params }: PageProps<'/[lang]/rutas/[rut
                       <Icon name="luggage" size={20} stroke={1.5} />
                     </div>
                     <div>
-                      <p className="docs-subtitulo">{t.beforeYouFly}</p>
+                      <p className="eyebrow">{t.beforeYouFly}</p>
                       <h2 className="docs-h2">{t.practicalInfo}</h2>
                     </div>
                   </div>
