@@ -24,7 +24,7 @@ export default function Tarifas({ lang, t: tr }: { lang: Lang; t: InicioContent[
         <div className="header">
           <div>
             <div className="eyebrow">{tr.eyebrow}</div>
-            <h2 className="section-headline" style={{ marginTop: 24 }}>
+            <h2 className="section-headline">
               {tr.titulo}<span className="accent">{tr.tituloAcento}</span>
             </h2>
             <p className="section-intro">{tr.intro}</p>

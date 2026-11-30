@@ -13,7 +13,7 @@ export default function Servicios({ lang, t }: { lang: Lang; t: InicioContent['s
         <div className="header" style={{ display: 'grid', gridTemplateColumns: '1fr auto', gap: 60, alignItems: 'end' }}>
           <div>
             <div className="eyebrow">{t.eyebrow}</div>
-            <h2 className="section-headline" style={{ marginTop: 24 }}>
+            <h2 className="section-headline">
               {t.titulo}<span className="accent">{t.tituloAcento}</span>
             </h2>
           </div>

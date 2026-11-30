@@ -2,8 +2,13 @@ import type { InicioContent } from '@/content/pages/inicio'
 
 
 
-// Sección "Por qué volar con Aerus" del home. Contenido: Sanity → Inicio → Secciones.
-export default function Experiencia({ t }: { t: InicioContent['experiencia'] }) {
+// Sección "Por qué volar con Aerus" del home. Contenido: Sanity → Inicio → Secciones,
+// salvo los datos destacados, que viven en content/pages/inicio.ts (no se editan en Sanity).
+// En ellos, {exclusivos} se reemplaza por el número de destinos exclusivos
+// (destinos del mapa sin Viva), calculado desde la Red de rutas.
+type Stat = InicioContent['experiencia']['stats'][number]
+export default function Experiencia({ t, stats, exclusivos }: { t: InicioContent['experiencia']; stats: Stat[]; exclusivos: number }) {
+  const fill = (s?: string | null) => (s ?? '').replaceAll('{exclusivos}', String(exclusivos))
   return (
     <section className="experiencia" id="experiencia">
       <div className="exp-photo">
@@ -15,26 +20,24 @@ export default function Experiencia({ t }: { t: InicioContent['experiencia'] }) 
       </div>
 
       <div className="exp-content">
-        <div className="exp-top">
+        <div>
           <div className="eyebrow">{t.eyebrow}</div>
-          <span className="exp-since">{t.since}</span>
+          <h2 className="section-headline exp-headline">
+            {t.linea1}<br/>
+            {t.linea2}<br/>
+            {t.linea3}<em>{t.acento}</em>
+          </h2>
         </div>
 
-        <h2 className="section-headline exp-headline">
-          {t.linea1}<br/>
-          {t.linea2}<br/>
-          {t.linea3}<em>{t.acento}</em>
-        </h2>
-
         <div className="exp-stats">
-          {t.stats.map((s, i) => (
+          {stats.map((s, i) => (
             <div key={i} className="exp-stat">
               <div className="exp-big">
-                {s.pre && <span className="exp-unit">{s.pre}</span>}
-                {s.num}<span className="exp-unit">{s.unit}</span>
+                {s.pre && <span className="exp-unit">{fill(s.pre)}</span>}
+                {fill(s.num)}<span className="exp-unit">{fill(s.unit)}</span>
               </div>
-              {s.label && <div className="exp-label">{s.label}</div>}
-              <div className="exp-sub">{s.sub}</div>
+              {s.label && <div className="exp-label">{fill(s.label)}</div>}
+              <div className="exp-sub">{fill(s.sub)}</div>
             </div>
           ))}
         </div>

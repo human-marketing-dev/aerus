@@ -107,7 +107,7 @@ export default async function FlightPassContactoPage({ params }: PageProps<'/[la
                   <a
                     href={`mailto:${t.email}?subject=${t.mailSubject}`}
                     className="btn btn-primary"
-                    style={{ width: '100%', justifyContent: 'center', display: 'flex', marginBottom: 10 }}
+                    style={{ width: '100%', justifyContent: 'center', display: 'flex' }}
                   >
                     <Icon name="mail" size={15} stroke={1.5} />
                     {t.email}
@@ -120,7 +120,7 @@ export default async function FlightPassContactoPage({ params }: PageProps<'/[la
                     <Icon name="phone" size={15} stroke={1.5} />
                     {t.telefono}
                   </a>
-                  <p style={{ font: '400 12px/1.4 var(--font-body)', color: 'rgba(255,255,255,0.30)', marginTop: 14 }}>
+                  <p style={{ font: '400 12px/1.4 var(--font-body)', color: 'rgba(255,255,255,0.30)', margin: 0 }}>
                     {t.horario}
                   </p>
                 </div>

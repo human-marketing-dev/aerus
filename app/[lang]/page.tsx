@@ -40,12 +40,14 @@ export default async function Page({ params }: PageProps<'/[lang]'>) {
   // Drop routes where either city isn't defined in the cities list
   const validCities = new Set(Object.keys(cities))
   const routes = allRoutes.filter(([a, b]) => validCities.has(a) && validCities.has(b))
+  // Destinos exclusivos: los del mapa sin Viva (mismo criterio que la leyenda "destino exclusivo")
+  const exclusivos = new Set(routes.flat().filter(c => !cities[c]?.viva)).size
 
   return (
     <>
       <Nav lang={lang}/>
       <Hero lang={lang} banners={t.banners}/>
-      <Experiencia t={t.experiencia}/>
+      <Experiencia t={t.experiencia} stats={inicio[lang].experiencia.stats} exclusivos={exclusivos}/>
       <BrandBanner texto={t.marca.texto}/>
       <Tarifas lang={lang} t={t.tarifas}/>
       <RoutesMapInteractive lang={lang} t={t.mapa} cities={cities} routes={routes}/>

@@ -273,7 +273,7 @@ export default function RoutesMapInteractive({ lang, t, cities, routes }: Props)
   }
 
   return (
-    <section className="rmi" id="mapa-interactivo">
+    <section className="rmi section-pad" id="mapa-interactivo">
       <div className="rmi-inner">
         <div className="rmi-copy">
           <div className="eyebrow" style={{ color: 'var(--aerus-spring-green)' }}>{t.eyebrow}</div>
@@ -285,8 +285,8 @@ export default function RoutesMapInteractive({ lang, t, cities, routes }: Props)
           </p>
 
           <div className="rmi-stats">
-            <div><span className="rmi-n">{totalRoutes}</span><span className="rmi-l">{t.statRutas}</span></div>
             <div><span className="rmi-n">{totalDestinos}</span><span className="rmi-l">{t.statDestinos}</span></div>
+            <div><span className="rmi-n">{totalRoutes}</span><span className="rmi-l">{t.statRutas}</span></div>
             <div><span className="rmi-n">{totalInternacionales}</span><span className="rmi-l">{t.statIntl}</span></div>
           </div>
 

@@ -12,7 +12,7 @@ export default function NewsletterClient({ t }: { t: ConfiguracionContent['bolet
       <Icon name="x-deco" size={80} className="x a"/>
       <div className="container inner">
         <div>
-          <div className="eyebrow" style={{ marginBottom: 32 }}>{t.eyebrow}</div>
+          <div className="eyebrow">{t.eyebrow}</div>
           <h2>
             {t.titulo}
             <span className="stroke">{t.tituloContorno}</span>

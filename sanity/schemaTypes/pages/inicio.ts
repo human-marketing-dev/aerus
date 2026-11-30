@@ -22,18 +22,10 @@ export const paginaInicio = definePage({
       dato('modelo', 'Modelo del avión (pie de foto)'),
       texto('caption', 'Pie de foto · detalle'),
       texto('eyebrow', 'Antetítulo'),
-      texto('since', 'Texto a la derecha del antetítulo'),
       texto('linea1', 'Título · línea 1'),
       texto('linea2', 'Título · línea 2'),
       texto('linea3', 'Título · línea 3 (antes del resaltado)'),
       texto('acento', 'Título · palabra resaltada'),
-      lista('stats', 'Datos destacados', 'dato', [
-        texto('pre', 'Texto pequeño antes del número (opcional)', { optional: true }),
-        texto('num', 'Número o frase grande'),
-        texto('unit', 'Unidad (opcional)', { optional: true }),
-        texto('label', 'Etiqueta (opcional)', { optional: true }),
-        parrafo('sub', 'Descripción'),
-      ], { itemTitle: 'num' }),
     ], { group: 'secciones', collapsed: true }),
 
     seccion('marca', 'Banner "Tu nueva forma de viajar"', [

@@ -13,7 +13,7 @@ export default function Espera({ lang, t }: { lang: Lang; t: InicioContent['espe
         <div className="header">
           <div>
             <div className="eyebrow">{t.eyebrow}</div>
-            <h2 className="section-headline" style={{ marginTop: 28, color: '#fff' }}>
+            <h2 className="section-headline" style={{ color: '#fff' }}>
               {t.titulo}<span className="accent" style={{ fontStyle: 'italic' }}>{t.tituloAcento}</span>{t.tituloFin}
             </h2>
           </div>
