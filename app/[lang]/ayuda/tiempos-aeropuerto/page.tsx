@@ -36,7 +36,7 @@ export default async function TiemposAeropuertoPage({ params }: PageProps<'/[lan
     <>
       <Nav lang={lang} />
       <main>
-        <section className="tiempos-hero">
+        <section className="tiempos-hero page-hero">
           <div className="container tiempos-hero-inner">
             <nav className="destino-breadcrumb" aria-label={ui.breadcrumbLabel}>
               <Link href={lp(lang, '/')}>{ui.home}</Link>
@@ -46,23 +46,23 @@ export default async function TiemposAeropuertoPage({ params }: PageProps<'/[lan
               <span aria-current="page">{tx.crumb}</span>
             </nav>
             <div className="eyebrow eyebrow--verde">{tx.eyebrow}</div>
-            <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
+            <h1 className="section-headline">
               {tx.titleA} <span className="accent">{tx.titleB}</span>
             </h1>
-            <p className="section-intro" style={{ color: 'rgba(255,255,255,0.65)' }}>
+            <p className="section-intro">
               {tx.intro}
             </p>
           </div>
         </section>
 
         {/* Timing cards */}
-        <section className="tiempos-cards-section">
+        <section className="tiempos-cards-section section-pad">
           <div className="container">
             <div className="tiempos-cards-grid">
               {tx.tarjetas.map((t, i) => (
                 <div
                   key={i}
-                  className={`tiempos-card${t.destacado ? ' tiempos-card--featured' : ''}`}
+                  className={`tiempos-card card${t.destacado ? ' tiempos-card--featured' : ''}`}
                 >
                   <div className="tiempos-card-top">
                     <div className="tiempos-card-type">{t.tipo}</div>
@@ -107,8 +107,8 @@ export default async function TiemposAeropuertoPage({ params }: PageProps<'/[lan
         <section className="section-pad tiempos-tips-section">
           <div className="container">
             <div className="tiempos-tips-inner">
-              <div className="docs-section-header" style={{ marginBottom: 24 }}>
-                <div className="docs-section-icon">
+              <div className="docs-section-header">
+                <div className="docs-section-icon icon-box">
                   <Icon name="check" size={20} stroke={1.5} />
                 </div>
                 <div>

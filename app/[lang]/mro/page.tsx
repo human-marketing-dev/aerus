@@ -29,29 +29,29 @@ export default async function MroPage({ params }: PageProps<'/[lang]/mro'>) {
     <>
       <Nav lang={lang} />
       <main>
-        <section className="mro-hero">
+        <section className="mro-hero page-hero">
           <div className="container mro-hero-inner">
             <div className="eyebrow eyebrow--verde">{t.eyebrow}</div>
-            <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
+            <h1 className="section-headline">
               {t.titlePre}<span className="accent">{t.titleAccent}</span>
             </h1>
-            <p className="section-intro" style={{ color: 'rgba(255,255,255,0.65)' }}>
+            <p className="section-intro">
               {t.intro}
             </p>
           </div>
         </section>
 
-        <section className="mro-servicios-section">
+        <section className="mro-servicios-section section-pad">
           <div className="container">
             <div className="mro-servicios-grid">
               {t.servicios.map((s) => (
-                <Link key={s.href} href={lp(lang, s.href)} className="mro-servicio-card">
-                  <div className="mro-servicio-icon">
+                <Link key={s.href} href={lp(lang, s.href)} className="mro-servicio-card card card-item card-hover">
+                  <div className="mro-servicio-icon icon-box card-icon">
                     <Icon name={s.icono} size={22} stroke={1.5} />
                   </div>
-                  <p className="mro-servicio-titulo">{s.titulo}</p>
-                  <p className="mro-servicio-desc">{s.descripcion}</p>
-                  <span className="mro-servicio-arr" aria-hidden="true">
+                  <p className="mro-servicio-titulo card-title">{s.titulo}</p>
+                  <p className="mro-servicio-desc card-desc">{s.descripcion}</p>
+                  <span className="mro-servicio-arr card-link" aria-hidden="true">
                     {t.verMas} <Arrow/>
                   </span>
                 </Link>

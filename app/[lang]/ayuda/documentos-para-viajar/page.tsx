@@ -36,7 +36,7 @@ export default async function DocumentosPage({ params }: PageProps<'/[lang]/ayud
     <>
       <Nav lang={lang} />
       <main>
-        <section className="docs-hero">
+        <section className="docs-hero page-hero">
           <div className="container docs-hero-inner">
             <nav className="destino-breadcrumb" aria-label={ui.breadcrumbLabel}>
               <Link href={lp(lang, '/')}>{ui.home}</Link>
@@ -46,10 +46,10 @@ export default async function DocumentosPage({ params }: PageProps<'/[lang]/ayud
               <span aria-current="page">{t.crumb}</span>
             </nav>
             <div className="eyebrow eyebrow--verde">{t.eyebrow}</div>
-            <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
+            <h1 className="section-headline">
               {t.titleA} <span className="accent">{t.titleB}</span>
             </h1>
-            <p className="section-intro" style={{ color: 'rgba(255,255,255,0.65)' }}>
+            <p className="section-intro">
               {t.intro}
             </p>
           </div>
@@ -62,7 +62,7 @@ export default async function DocumentosPage({ params }: PageProps<'/[lang]/ayud
                 {t.secciones.map((sec, i) => (
                   <div key={i} className="docs-section">
                     <div className="docs-section-header">
-                      <div className="docs-section-icon">
+                      <div className="docs-section-icon icon-box">
                         <Icon name={sec.icono} size={20} stroke={1.5} />
                       </div>
                       <div>
@@ -86,7 +86,7 @@ export default async function DocumentosPage({ params }: PageProps<'/[lang]/ayud
               </div>
 
               <aside className="docs-sidebar">
-                <div className="docs-sidebar-card">
+                <div className="docs-sidebar-card card">
                   <h3 className="docs-sidebar-title">{t.sidebarTitle}</h3>
                   <ul className="docs-related-list">
                     {t.relacionados.map(r => (

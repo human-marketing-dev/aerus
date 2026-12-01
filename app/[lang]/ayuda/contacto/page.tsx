@@ -40,7 +40,7 @@ export default async function ContactoPage({ params }: PageProps<'/[lang]/ayuda/
     <>
       <Nav lang={lang} />
       <main>
-        <section className="contact-hero">
+        <section className="contact-hero page-hero">
           <div className="container contact-hero-inner">
             <nav className="destino-breadcrumb" aria-label={ui.breadcrumbLabel}>
               <Link href={lp(lang, '/')}>{ui.home}</Link>
@@ -52,10 +52,10 @@ export default async function ContactoPage({ params }: PageProps<'/[lang]/ayuda/
             <div className="eyebrow eyebrow--verde">
               {t.eyebrow}
             </div>
-            <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
+            <h1 className="section-headline">
               {t.titleA} <span className="accent">{t.titleB}</span>
             </h1>
-            <p className="section-intro" style={{ color: 'rgba(255,255,255,0.65)' }}>
+            <p className="section-intro">
               {t.intro}
             </p>
           </div>
@@ -71,9 +71,9 @@ export default async function ContactoPage({ params }: PageProps<'/[lang]/ayuda/
                 return (
                   <div
                     key={canal.href}
-                    className={`contact-card${canal.destacado ? ' contact-card--destacado' : ''}`}
+                    className={`contact-card card${canal.destacado ? ' contact-card--destacado' : ''}`}
                   >
-                    <div className="contact-card-icon">
+                    <div className="contact-card-icon icon-box">
                       <Icon name={canal.icono} size={22} stroke={1.5} />
                     </div>
                     <p className="contact-card-label">{canal.label}</p>
@@ -99,12 +99,12 @@ export default async function ContactoPage({ params }: PageProps<'/[lang]/ayuda/
         </section>
 
         {/* Social + Hours */}
-        <section className="contact-lower-section">
+        <section className="contact-lower-section section-pad">
           <div className="container">
             <div className="contact-lower-grid">
 
               {/* Social media */}
-              <div className="contact-social-card">
+              <div className="contact-social-card card">
                 <div className="eyebrow contact-card-eyebrow">{t.socialEyebrow}</div>
                 <h2 className="contact-lower-title">{t.socialTitle}</h2>
                 <p className="contact-lower-desc">
@@ -128,7 +128,7 @@ export default async function ContactoPage({ params }: PageProps<'/[lang]/ayuda/
               </div>
 
               {/* Hours */}
-              <div className="contact-hours-card">
+              <div className="contact-hours-card card">
                 <div className="eyebrow contact-card-eyebrow">{t.hoursEyebrow}</div>
                 <h2 className="contact-lower-title">{t.hoursTitle}</h2>
                 <table className="contact-hours-table">
@@ -141,7 +141,7 @@ export default async function ContactoPage({ params }: PageProps<'/[lang]/ayuda/
                     ))}
                   </tbody>
                 </table>
-                <div className="docs-callout" style={{ marginTop: 24 }}>
+                <div className="docs-callout">
                   <span className="docs-callout-icon" aria-hidden="true">⚑</span>
                   <p>
                     {t.specialNote}

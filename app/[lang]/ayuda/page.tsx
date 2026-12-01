@@ -29,12 +29,12 @@ export default async function AyudaPage({ params }: PageProps<'/[lang]/ayuda'>) 
     <>
       <Nav lang={lang} />
       <main>
-        <section className="ayuda-hero">
+        <section className="ayuda-hero page-hero">
           <div className="container ayuda-hero-inner">
             <div className="eyebrow eyebrow--verde">
               {t.eyebrow}
             </div>
-            <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
+            <h1 className="section-headline">
               {t.titleA}<br />
               <span className="accent">{t.titleB}</span>
             </h1>
@@ -62,13 +62,13 @@ export default async function AyudaPage({ params }: PageProps<'/[lang]/ayuda'>) 
                 <Link
                   key={cat.href}
                   href={lp(lang, cat.href)}
-                  className="ayuda-cat-card"
+                  className="ayuda-cat-card card card-item card-hover"
                 >
-                  <div className="ayuda-cat-icon">
+                  <div className="ayuda-cat-icon icon-box card-icon">
                     <Icon name={cat.icono} size={22} stroke={1.5} />
                   </div>
-                  <h3 className="ayuda-cat-title">{cat.titulo}</h3>
-                  <p className="ayuda-cat-desc">{cat.descripcion}</p>
+                  <h3 className="ayuda-cat-title card-title">{cat.titulo}</h3>
+                  <p className="ayuda-cat-desc card-desc">{cat.descripcion}</p>
                   <Arrow className="ayuda-cat-arrow"/>
                 </Link>
               ))}
@@ -76,7 +76,7 @@ export default async function AyudaPage({ params }: PageProps<'/[lang]/ayuda'>) 
           </div>
         </section>
 
-        <section className="ayuda-contact-strip">
+        <section className="ayuda-contact-strip section-pad-sm">
           <div className="container ayuda-contact-inner">
             <div className="ayuda-contact-copy">
               <div className="eyebrow eyebrow--verde">{t.contactEyebrow}</div>

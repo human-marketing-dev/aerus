@@ -47,16 +47,16 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/blog'>): P
 
 function PostCard({ post, lang }: { post: BlogPost; lang: Lang }) {
   return (
-    <article className="blog-card">
+    <article className="blog-card card card-item card-hover">
       <div className="blog-card-meta">
         <span className={`blog-card-cat blog-card-cat--${post.grupo}`}>{post.categoria}</span>
         <time className="blog-card-fecha" dateTime={post.fecha}>
           {formatFecha(post.fecha, lang)}
         </time>
       </div>
-      <h2 className="blog-card-titulo">{post.titulo}</h2>
-      <p className="blog-card-extracto">{post.extracto}</p>
-      <Link href={lp(lang, `/blog/${post.slug}/`)} className="blog-card-link">
+      <h2 className="blog-card-titulo card-title">{post.titulo}</h2>
+      <p className="blog-card-extracto card-desc">{post.extracto}</p>
+      <Link href={lp(lang, `/blog/${post.slug}/`)} className="blog-card-link card-link">
         {T[lang].readMore}
         <Arrow/>
       </Link>
@@ -79,7 +79,7 @@ export default async function BlogPage({ params }: PageProps<'/[lang]/blog'>) {
       <Nav lang={lang} />
       <main>
 
-        <section className="blog-hero">
+        <section className="blog-hero page-hero">
           <div className="container">
             <div className="eyebrow eyebrow--verde">{t.eyebrow}</div>
             <h1 className="blog-hero-headline">{t.title}</h1>
@@ -89,7 +89,7 @@ export default async function BlogPage({ params }: PageProps<'/[lang]/blog'>) {
           </div>
         </section>
 
-        <section className="blog-body">
+        <section className="blog-body section-pad">
           <div className="container">
 
             {destinos.length > 0 && (

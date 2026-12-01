@@ -67,7 +67,7 @@ export default async function FaqPage({ params }: PageProps<'/[lang]/ayuda/faq'>
       />
       <Nav lang={lang} />
       <main>
-        <section className="faq-hero">
+        <section className="faq-hero page-hero">
           <div className="container faq-hero-inner">
             <nav className="destino-breadcrumb" aria-label={ui.breadcrumbLabel}>
               <Link href={lp(lang, '/')}>{ui.home}</Link>
@@ -79,10 +79,10 @@ export default async function FaqPage({ params }: PageProps<'/[lang]/ayuda/faq'>
             <div className="eyebrow eyebrow--verde">
               {t.eyebrow}
             </div>
-            <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
+            <h1 className="section-headline">
               {t.titleA} <span className="accent">{t.titleB}</span>
             </h1>
-            <p className="section-intro" style={{ color: 'rgba(255,255,255,0.65)' }}>
+            <p className="section-intro">
               {t.intro}
             </p>
           </div>

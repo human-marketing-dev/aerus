@@ -36,7 +36,7 @@ export default async function CotizacionMroPage({ params }: PageProps<'/[lang]/m
     <>
       <Nav lang={lang} />
       <main>
-        <section className="mro-hero">
+        <section className="mro-hero page-hero">
           <div className="container mro-hero-inner">
             <nav className="destino-breadcrumb" aria-label={ui.breadcrumbLabel}>
               <Link href={lp(lang, '/')}>{ui.home}</Link>
@@ -46,23 +46,23 @@ export default async function CotizacionMroPage({ params }: PageProps<'/[lang]/m
               <span aria-current="page">{t.crumb}</span>
             </nav>
             <div className="eyebrow eyebrow--verde">{t.eyebrow}</div>
-            <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
+            <h1 className="section-headline">
               {t.titlePre}<span className="accent">{t.titleAccent}</span>
             </h1>
-            <p className="section-intro" style={{ color: 'rgba(255,255,255,0.65)' }}>
+            <p className="section-intro">
               {t.intro}
             </p>
           </div>
         </section>
 
-        <section className="mro-body">
+        <section className="mro-body section-pad">
           <div className="container">
             <div className="docs-layout">
 
               <div>
                 {/* Pasos */}
-                <div className="docs-section" style={{ paddingBottom: 40, marginBottom: 40 }}>
-                  <h2 className="docs-h2" style={{ marginBottom: 28 }}>{t.pasosTitle}</h2>
+                <div className="docs-section">
+                  <h2 className="docs-h2">{t.pasosTitle}</h2>
                   <ol className="fact-steps">
                     {t.pasos.map((paso, i) => (
                       <li key={i} className="fact-step">
@@ -78,8 +78,8 @@ export default async function CotizacionMroPage({ params }: PageProps<'/[lang]/m
 
                 {/* Datos necesarios */}
                 <div>
-                  <div className="docs-section-header" style={{ marginBottom: 20 }}>
-                    <div className="docs-section-icon">
+                  <div className="docs-section-header">
+                    <div className="docs-section-icon icon-box">
                       <Icon name="check" size={20} stroke={1.5} />
                     </div>
                     <div>
@@ -90,7 +90,7 @@ export default async function CotizacionMroPage({ params }: PageProps<'/[lang]/m
                   <ul className="docs-list">
                     {t.datos.map((d) => <li key={d}>{d}</li>)}
                   </ul>
-                  <div className="docs-callout" style={{ marginTop: 20 }}>
+                  <div className="docs-callout">
                     <span className="docs-callout-icon" aria-hidden="true">⚑</span>
                     <p>{t.urgente}</p>
                   </div>
@@ -99,7 +99,7 @@ export default async function CotizacionMroPage({ params }: PageProps<'/[lang]/m
 
               {/* Sidebar — contacto */}
               <aside className="docs-sidebar">
-                <div className="mro-contact-card">
+                <div className="mro-contact-card card">
                   <p className="mro-contact-card-tag">{t.contactTag}</p>
                   <h3 className="mro-contact-card-title">{t.contactTitle}</h3>
 
@@ -115,7 +115,7 @@ export default async function CotizacionMroPage({ params }: PageProps<'/[lang]/m
                   <p className="mro-contact-horario">{t.horario}</p>
                 </div>
 
-                <div className="docs-sidebar-card" style={{ marginTop: 16 }}>
+                <div className="docs-sidebar-card card">
                   <p className="docs-sidebar-card-title">{t.serviciosTitle}</p>
                   <ul className="docs-related-list">
                     {t.servicios.map((o) => (

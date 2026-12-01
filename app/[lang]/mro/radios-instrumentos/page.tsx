@@ -36,7 +36,7 @@ export default async function RadiosInstrumentosPage({ params }: PageProps<'/[la
     <>
       <Nav lang={lang} />
       <main>
-        <section className="mro-hero">
+        <section className="mro-hero page-hero">
           <div className="container mro-hero-inner">
             <nav className="destino-breadcrumb" aria-label={ui.breadcrumbLabel}>
               <Link href={lp(lang, '/')}>{ui.home}</Link>
@@ -46,23 +46,23 @@ export default async function RadiosInstrumentosPage({ params }: PageProps<'/[la
               <span aria-current="page">{t.crumb}</span>
             </nav>
             <div className="eyebrow eyebrow--verde">{t.eyebrow}</div>
-            <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
+            <h1 className="section-headline">
               {t.titlePre}<span className="accent">{t.titleAccent}</span>
             </h1>
-            <p className="section-intro" style={{ color: 'rgba(255,255,255,0.65)' }}>
+            <p className="section-intro">
               {t.intro}
             </p>
           </div>
         </section>
 
-        <section className="mro-body">
+        <section className="mro-body section-pad">
           <div className="container">
             <div className="docs-layout">
 
               <div>
-                <div className="docs-section" style={{ paddingBottom: 36, marginBottom: 36 }}>
+                <div className="docs-section">
                   <div className="docs-section-header">
-                    <div className="docs-section-icon">
+                    <div className="docs-section-icon icon-box">
                       <Icon name="wifi" size={20} stroke={1.5} />
                     </div>
                     <div>
@@ -81,8 +81,8 @@ export default async function RadiosInstrumentosPage({ params }: PageProps<'/[la
                 </div>
 
                 <div>
-                  <div className="docs-section-header" style={{ marginBottom: 20 }}>
-                    <div className="docs-section-icon">
+                  <div className="docs-section-header">
+                    <div className="docs-section-icon icon-box">
                       <Icon name="check" size={20} stroke={1.5} />
                     </div>
                     <div>
@@ -93,7 +93,7 @@ export default async function RadiosInstrumentosPage({ params }: PageProps<'/[la
                   <ul className="docs-list">
                     {t.marcas.map((m) => <li key={m}>{m}</li>)}
                   </ul>
-                  <div className="docs-callout" style={{ marginTop: 16 }}>
+                  <div className="docs-callout">
                     <span className="docs-callout-icon" aria-hidden="true">⚑</span>
                     <p>{t.marcasCallout}</p>
                   </div>
@@ -101,7 +101,7 @@ export default async function RadiosInstrumentosPage({ params }: PageProps<'/[la
               </div>
 
               <aside className="docs-sidebar">
-                <div className="docs-sidebar-card">
+                <div className="docs-sidebar-card card">
                   <p className="docs-sidebar-card-title">{t.otrosTitle}</p>
                   <ul className="docs-related-list">
                     {t.otros.map((o) => (
@@ -114,10 +114,10 @@ export default async function RadiosInstrumentosPage({ params }: PageProps<'/[la
                     ))}
                   </ul>
                 </div>
-                <div className="mro-cta-sidebar">
+                <div className="mro-cta-sidebar card-dark">
                   <p className="mro-cta-sidebar-titulo">{t.ctaTitle}</p>
                   <p className="mro-cta-sidebar-desc">{t.ctaDesc}</p>
-                  <Link href={lp(lang, t.ctaHref)} className="btn btn-primary" style={{ width: '100%', justifyContent: 'center' }}>
+                  <Link href={lp(lang, t.ctaHref)} className="btn btn-primary btn-block">
                     {t.ctaButton}
                   </Link>
                 </div>

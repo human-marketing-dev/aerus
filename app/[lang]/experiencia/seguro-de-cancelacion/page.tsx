@@ -36,7 +36,7 @@ export default async function SeguroDeCancelacionPage({ params }: PageProps<'/[l
     <>
       <Nav lang={lang} />
       <main>
-        <section className="exp-hero">
+        <section className="exp-hero page-hero">
           <div className="container exp-hero-inner">
             <nav className="destino-breadcrumb" aria-label={ui.breadcrumbLabel}>
               <Link href={lp(lang, '/')}>{ui.home}</Link>
@@ -46,24 +46,24 @@ export default async function SeguroDeCancelacionPage({ params }: PageProps<'/[l
               <span aria-current="page">{t.crumb}</span>
             </nav>
             <div className="eyebrow eyebrow--verde">{t.heroEyebrow}</div>
-            <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
+            <h1 className="section-headline">
               {t.heroTitlePre}<span className="accent">{t.heroTitleAccent}</span>
             </h1>
-            <p className="section-intro" style={{ color: 'rgba(255,255,255,0.65)' }}>
+            <p className="section-intro">
               {t.heroIntro}
             </p>
           </div>
         </section>
 
-        <section className="exp-body">
+        <section className="exp-body section-pad">
           <div className="container">
             <div className="docs-layout">
 
               <div>
                 {/* Qué cubre */}
-                <div className="docs-section" style={{ paddingBottom: 36, marginBottom: 36 }}>
+                <div className="docs-section">
                   <div className="docs-section-header">
-                    <div className="docs-section-icon">
+                    <div className="docs-section-icon icon-box">
                       <Icon name="circle-check" size={20} stroke={1.5} />
                     </div>
                     <div>
@@ -77,9 +77,9 @@ export default async function SeguroDeCancelacionPage({ params }: PageProps<'/[l
                 </div>
 
                 {/* Qué NO cubre */}
-                <div className="docs-section" style={{ paddingBottom: 36, marginBottom: 36 }}>
+                <div className="docs-section">
                   <div className="docs-section-header">
-                    <div className="docs-section-icon">
+                    <div className="docs-section-icon icon-box">
                       <Icon name="x-mark" size={20} stroke={1.5} />
                     </div>
                     <div>
@@ -93,8 +93,8 @@ export default async function SeguroDeCancelacionPage({ params }: PageProps<'/[l
                 </div>
 
                 {/* Cómo contratar */}
-                <div className="docs-section" style={{ paddingBottom: 36, marginBottom: 36 }}>
-                  <h2 className="docs-h2" style={{ marginBottom: 24 }}>{t.contratarTitle}</h2>
+                <div className="docs-section">
+                  <h2 className="docs-h2">{t.contratarTitle}</h2>
                   <ol className="fact-steps">
                     {t.pasosContratar.map((paso, i) => (
                       <li key={i} className="fact-step">
@@ -109,7 +109,7 @@ export default async function SeguroDeCancelacionPage({ params }: PageProps<'/[l
 
                 {/* FAQ */}
                 <div>
-                  <h2 className="docs-h2" style={{ marginBottom: 20 }}>{t.faqTitle}</h2>
+                  <h2 className="docs-h2">{t.faqTitle}</h2>
                   <dl className="destino-faq">
                     {t.preguntas.map((p) => (
                       <div key={p.pregunta} className="destino-faq-item">
@@ -122,14 +122,14 @@ export default async function SeguroDeCancelacionPage({ params }: PageProps<'/[l
               </div>
 
               <aside className="docs-sidebar">
-                <div className="mro-cta-sidebar">
+                <div className="mro-cta-sidebar card-dark">
                   <p className="mro-cta-sidebar-titulo">{t.ctaTitle}</p>
                   <p className="mro-cta-sidebar-desc">{t.ctaDesc}</p>
-                  <Link href={lp(lang, t.ctaHref)} className="btn btn-primary" style={{ width: '100%', justifyContent: 'center' }}>
+                  <Link href={lp(lang, t.ctaHref)} className="btn btn-primary btn-block">
                     {t.ctaButton}
                   </Link>
                 </div>
-                <div className="docs-sidebar-card" style={{ marginTop: 16 }}>
+                <div className="docs-sidebar-card card">
                   <p className="docs-sidebar-card-title">{t.relacionadosTitle}</p>
                   <ul className="docs-related-list">
                     {t.relacionados.map((r) => (

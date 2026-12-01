@@ -119,7 +119,7 @@ export default async function DestinoPage({ params }: PageProps<'/[lang]/destino
       <main>
 
         {/* ── Hero ────────────────────────────────────────────── */}
-        <section className="destino-hero">
+        <section className="destino-hero page-hero">
           {destino.imagen && (
             <div
               className="destino-hero-bg"
@@ -163,7 +163,7 @@ export default async function DestinoPage({ params }: PageProps<'/[lang]/destino
         </section>
 
         {/* ── Body ────────────────────────────────────────────── */}
-        <section className="destino-body">
+        <section className="destino-body section-pad">
           <div className="container destino-layout">
 
             {/* Content column */}
@@ -223,7 +223,7 @@ export default async function DestinoPage({ params }: PageProps<'/[lang]/destino
 
             {/* Sidebar */}
             <aside className="destino-sidebar">
-              <div className="destino-routes-card">
+              <div className="destino-routes-card card">
                 <p className="destino-sidebar-stat">{rutaLabel}</p>
                 <p className="destino-sidebar-label">
                   {fill(t.sidebarLabel, { nombre: destino.nombre })}

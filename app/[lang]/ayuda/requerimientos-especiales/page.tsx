@@ -36,7 +36,7 @@ export default async function RequerimientosEspecialesPage({ params }: PageProps
     <>
       <Nav lang={lang} />
       <main>
-        <section className="req-hero">
+        <section className="req-hero page-hero">
           <div className="container req-hero-inner">
             <nav className="destino-breadcrumb" aria-label={ui.breadcrumbLabel}>
               <Link href={lp(lang, '/')}>{ui.home}</Link>
@@ -46,10 +46,10 @@ export default async function RequerimientosEspecialesPage({ params }: PageProps
               <span aria-current="page">{t.crumb}</span>
             </nav>
             <div className="eyebrow eyebrow--verde">{t.eyebrow}</div>
-            <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
+            <h1 className="section-headline">
               {t.titleA} <span className="accent">{t.titleB}</span>
             </h1>
-            <p className="section-intro" style={{ color: 'rgba(255,255,255,0.65)' }}>
+            <p className="section-intro">
               {t.intro}
             </p>
           </div>
@@ -68,7 +68,7 @@ export default async function RequerimientosEspecialesPage({ params }: PageProps
                     className="docs-section req-section"
                   >
                     <div className="docs-section-header">
-                      <div className="docs-section-icon">
+                      <div className="docs-section-icon icon-box">
                         <Icon name={sec.icono} size={20} stroke={1.5} />
                       </div>
                       <h2 className="docs-h2">{sec.titulo}</h2>
@@ -88,8 +88,8 @@ export default async function RequerimientosEspecialesPage({ params }: PageProps
                 ))}
 
                 {/* Bottom CTA */}
-                <div className="req-cta-card">
-                  <div className="req-cta-icon">
+                <div className="req-cta-card card-dark">
+                  <div className="req-cta-icon icon-box">
                     <Icon name="phone" size={22} stroke={1.5} />
                   </div>
                   <div className="req-cta-body">
@@ -106,7 +106,7 @@ export default async function RequerimientosEspecialesPage({ params }: PageProps
 
               {/* Sidebar */}
               <aside className="docs-sidebar">
-                <div className="docs-sidebar-card">
+                <div className="docs-sidebar-card card">
                   <h3 className="docs-sidebar-title">{t.onThisPage}</h3>
                   <ul className="req-nav-list">
                     {secciones.map((sec) => (

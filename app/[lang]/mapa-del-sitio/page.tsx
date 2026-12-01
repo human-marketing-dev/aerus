@@ -212,16 +212,16 @@ export default async function MapaDelSitioPage({ params }: PageProps<'/[lang]/ma
     <>
       <Nav lang={lang} />
       <main>
-        <section className="sitemap-hero">
+        <section className="sitemap-hero page-hero">
           <div className="container">
             <div className="eyebrow eyebrow--verde">{t.eyebrow}</div>
-            <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
+            <h1 className="section-headline">
               {t.title}
             </h1>
           </div>
         </section>
 
-        <section className="sitemap-body">
+        <section className="sitemap-body section-pad">
           <div className="container sitemap-tree">
 
             <div className="sitemap-legend" role="note" aria-label={t.legendLabel}>

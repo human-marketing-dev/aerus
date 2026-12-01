@@ -22,13 +22,13 @@ export default function Servicios({ lang, t }: { lang: Lang; t: InicioContent['s
         </div>
         <div className="grid">
           {t.items.map(s => (
-            <div className="servicio" key={s.num}>
+            <div className="servicio card card-item card-hover" key={s.num}>
               <span className="num">{s.num}</span>
-              <div className="icon"><Icon name={s.icono} size={22} stroke={1.8}/></div>
+              <div className="icon icon-box card-icon"><Icon name={s.icono} size={22} stroke={1.8}/></div>
               {s.badge && <span className="badge">{s.badge}</span>}
-              <h3>{s.titulo}</h3>
-              <p>{s.texto}</p>
-              <Link href={lp(lang, s.href)} className="footer-link">{t.verMas} <Arrow/></Link>
+              <h3 className="card-title">{s.titulo}</h3>
+              <p className="card-desc">{s.texto}</p>
+              <Link href={lp(lang, s.href)} className="footer-link card-link">{t.verMas} <Arrow/></Link>
             </div>
           ))}
         </div>

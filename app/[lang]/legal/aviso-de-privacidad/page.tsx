@@ -32,7 +32,7 @@ export default async function AvisoPrivacidadPage({ params }: PageProps<'/[lang]
       <Nav lang={lang} />
       <main>
 
-        <section className="legal-hero">
+        <section className="legal-hero page-hero">
           <div className="container">
             <nav className="destino-breadcrumb" aria-label={ui.breadcrumbLabel}>
               <Link href={lp(lang, '/')}>{ui.home}</Link>
@@ -46,7 +46,7 @@ export default async function AvisoPrivacidadPage({ params }: PageProps<'/[lang]
           </div>
         </section>
 
-        <section className="legal-body">
+        <section className="legal-body section-pad">
           <div className="container">
             <div className="legal-layout">
 
@@ -61,7 +61,7 @@ export default async function AvisoPrivacidadPage({ params }: PageProps<'/[lang]
               </article>
 
               <aside className="legal-sidebar">
-                <div className="docs-sidebar-card">
+                <div className="docs-sidebar-card card">
                   <p className="docs-sidebar-card-title">{t.tocTitle}</p>
                   <ul className="legal-toc">
                     {t.secciones.map(s => (
@@ -71,7 +71,7 @@ export default async function AvisoPrivacidadPage({ params }: PageProps<'/[lang]
                     ))}
                   </ul>
                 </div>
-                <div className="docs-sidebar-card" style={{ marginTop: 16 }}>
+                <div className="docs-sidebar-card card">
                   <p className="docs-sidebar-card-title">{t.otherTitle}</p>
                   <ul className="docs-related-list">
                     {t.otherDocs.map(r => (
@@ -84,7 +84,7 @@ export default async function AvisoPrivacidadPage({ params }: PageProps<'/[lang]
                     ))}
                   </ul>
                 </div>
-                <div className="docs-sidebar-card" style={{ marginTop: 16 }}>
+                <div className="docs-sidebar-card card">
                   <p className="docs-sidebar-card-title">{t.contactTitle}</p>
                   <p style={{ font: '400 13px/1.6 var(--font-body)', color: 'var(--forest-500)', marginBottom: 12 }}>
                     {t.contactDesc}

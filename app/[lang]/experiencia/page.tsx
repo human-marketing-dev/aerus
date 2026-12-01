@@ -30,29 +30,29 @@ export default async function ExperienciaPage({ params }: PageProps<'/[lang]/exp
     <>
       <Nav lang={lang} />
       <main>
-        <section className="exp-hero">
+        <section className="exp-hero page-hero">
           <div className="container exp-hero-inner">
             <div className="eyebrow eyebrow--verde">{t.heroEyebrow}</div>
-            <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
+            <h1 className="section-headline">
               {t.heroTitlePre}<span className="accent">{t.heroTitleAccent}</span>{t.heroTitlePost}
             </h1>
-            <p className="section-intro" style={{ color: 'rgba(255,255,255,0.65)' }}>
+            <p className="section-intro">
               {t.heroIntro}
             </p>
           </div>
         </section>
 
-        <section className="exp-servicios-section">
+        <section className="exp-servicios-section section-pad">
           <div className="container">
             <div className="exp-servicios-grid">
               {t.servicios.map((s) => (
-                <Link key={s.href} href={lp(lang, s.href)} className="exp-servicio-card">
-                  <div className="exp-servicio-icon">
+                <Link key={s.href} href={lp(lang, s.href)} className="exp-servicio-card card card-item card-hover">
+                  <div className="exp-servicio-icon icon-box card-icon">
                     <Icon name={s.icono} size={22} stroke={1.5} />
                   </div>
-                  <p className="exp-servicio-titulo">{s.titulo}</p>
-                  <p className="exp-servicio-desc">{s.descripcion}</p>
-                  <span className="exp-servicio-arr" aria-hidden="true">
+                  <p className="exp-servicio-titulo card-title">{s.titulo}</p>
+                  <p className="exp-servicio-desc card-desc">{s.descripcion}</p>
+                  <span className="exp-servicio-arr card-link" aria-hidden="true">
                     {t.conocerMas} <Arrow/>
                   </span>
                 </Link>
@@ -62,7 +62,7 @@ export default async function ExperienciaPage({ params }: PageProps<'/[lang]/exp
         </section>
 
         {/* ── Procesos eficientes ── */}
-        <section className="exp-procesos-section">
+        <section className="exp-procesos-section section-pad">
           <div className="container">
             <div className="exp-procesos-header">
               <div className="eyebrow eyebrow--verde">{t.procesosEyebrow}</div>
@@ -88,7 +88,7 @@ export default async function ExperienciaPage({ params }: PageProps<'/[lang]/exp
         </section>
 
         {/* ── Servicios adicionales ── */}
-        <section className="exp-adicionales-section">
+        <section className="exp-adicionales-section section-pad">
           <div className="container">
             <div className="exp-adicionales-header">
               <div className="eyebrow">{t.adicionalesEyebrow}</div>
@@ -96,13 +96,13 @@ export default async function ExperienciaPage({ params }: PageProps<'/[lang]/exp
             </div>
             <div className="exp-adicionales-grid">
               {t.serviciosAdicionales.map((s) => (
-                <Link key={s.href} href={lp(lang, s.href)} className="exp-adicional-card">
-                  <div className="exp-adicional-icon">
+                <Link key={s.href} href={lp(lang, s.href)} className="exp-adicional-card card card-item card-hover">
+                  <div className="exp-adicional-icon icon-box card-icon">
                     <Icon name={s.icono} size={20} stroke={1.5} />
                   </div>
-                  <p className="exp-adicional-titulo">{s.titulo}</p>
-                  <p className="exp-adicional-desc">{s.desc}</p>
-                  <span className="exp-adicional-arr">
+                  <p className="exp-adicional-titulo card-title">{s.titulo}</p>
+                  <p className="exp-adicional-desc card-desc">{s.desc}</p>
+                  <span className="exp-adicional-arr card-link">
                     {t.saberMas} <Arrow/>
                   </span>
                 </Link>

@@ -37,13 +37,13 @@ export default async function RutasPage({ params }: PageProps<'/[lang]/rutas'>) 
       <main>
 
         {/* ── Hero ── */}
-        <section className="rutas-hero">
+        <section className="rutas-hero page-hero">
           <div className="container rutas-hero-inner">
             <div className="eyebrow eyebrow--verde">{t.eyebrow}</div>
-            <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
+            <h1 className="section-headline">
               {t.titleA}<span className="accent">{t.titleAccent}</span>
             </h1>
-            <p className="section-intro" style={{ color: 'rgba(255,255,255,0.60)' }}>
+            <p className="section-intro">
               {fill(t.intro, { n: rutas.length })}
             </p>
             <div className="hero-stats">
@@ -63,7 +63,7 @@ export default async function RutasPage({ params }: PageProps<'/[lang]/rutas'>) 
         </section>
 
         {/* ── Rutas nacionales ── */}
-        <section className="rutas-section">
+        <section className="rutas-section section-pad">
           <div className="container">
             <p className="eyebrow">{t.domestic}</p>
             <div className="rutas-grid">
@@ -75,9 +75,9 @@ export default async function RutasPage({ params }: PageProps<'/[lang]/rutas'>) 
         </section>
 
         {/* ── Rutas internacionales ── */}
-        <section className="rutas-section rutas-section--dark">
+        <section className="rutas-section section-pad rutas-section--dark">
           <div className="container">
-            <p className="eyebrow eyebrow--verde">{t.international}</p>
+            <p className="eyebrow">{t.international}</p>
             <div className="rutas-grid">
               {internacionales.map(r => (
                 <RutaCard key={r.slug} r={r} lang={lang} t={t} dark />
@@ -87,7 +87,7 @@ export default async function RutasPage({ params }: PageProps<'/[lang]/rutas'>) 
         </section>
 
         {/* ── Alianza con Viva ── */}
-        <section className="rutas-viva-strip">
+        <section className="rutas-viva-strip section-pad-sm">
           <div className="container rutas-viva-inner">
             <div className="rutas-viva-text">
               <p className="eyebrow eyebrow--verde">{t.vivaLabel}</p>
@@ -116,7 +116,7 @@ function RutaCard({ r, lang, t, dark = false }: { r: RutaData; lang: Lang; t: Ru
         : `~${Math.floor(r.duracionMin / 60)}h ${r.duracionMin % 60}min`
 
   return (
-    <Link href={lp(lang, `/rutas/${r.slug}/`)} className={`ruta-card${dark ? ' ruta-card--dark' : ''}`}>
+    <Link href={lp(lang, `/rutas/${r.slug}/`)} className={`ruta-card card${dark ? ' ruta-card--dark' : ''}`}>
       <div className="ruta-card-codes">
         <span className="ruta-card-iata">{r.iataOrigen}</span>
         <span className="ruta-card-line" aria-hidden="true" />

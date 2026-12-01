@@ -36,7 +36,7 @@ export default async function ProcesoAgilPage({ params }: PageProps<'/[lang]/exp
     <>
       <Nav lang={lang} />
       <main>
-        <section className="exp-hero">
+        <section className="exp-hero page-hero">
           <div className="container exp-hero-inner">
             <nav className="destino-breadcrumb" aria-label={ui.breadcrumbLabel}>
               <Link href={lp(lang, '/')}>{ui.home}</Link>
@@ -46,24 +46,24 @@ export default async function ProcesoAgilPage({ params }: PageProps<'/[lang]/exp
               <span aria-current="page">{t.crumb}</span>
             </nav>
             <div className="eyebrow eyebrow--verde">{t.heroEyebrow}</div>
-            <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
+            <h1 className="section-headline">
               {t.heroTitlePre}<span className="accent">{t.heroTitleAccent}</span>
             </h1>
-            <p className="section-intro" style={{ color: 'rgba(255,255,255,0.65)' }}>
+            <p className="section-intro">
               {t.heroIntro}
             </p>
           </div>
         </section>
 
-        <section className="exp-body">
+        <section className="exp-body section-pad">
           <div className="container">
             <div className="docs-layout">
 
               <div>
                 {/* Comparación */}
-                <div className="docs-section" style={{ paddingBottom: 40, marginBottom: 40 }}>
-                  <div className="docs-section-header" style={{ marginBottom: 24 }}>
-                    <div className="docs-section-icon">
+                <div className="docs-section">
+                  <div className="docs-section-header">
+                    <div className="docs-section-icon icon-box">
                       <Icon name="clock" size={20} stroke={1.5} />
                     </div>
                     <div>
@@ -89,8 +89,8 @@ export default async function ProcesoAgilPage({ params }: PageProps<'/[lang]/exp
 
                 {/* Pasos */}
                 <div>
-                  <div className="docs-section-header" style={{ marginBottom: 28 }}>
-                    <div className="docs-section-icon">
+                  <div className="docs-section-header">
+                    <div className="docs-section-icon icon-box">
                       <Icon name="plane-takeoff" size={20} stroke={1.5} />
                     </div>
                     <div>
@@ -100,13 +100,13 @@ export default async function ProcesoAgilPage({ params }: PageProps<'/[lang]/exp
                   </div>
                   <div className="exp-pasos-grid">
                     {t.pasos.map((p) => (
-                      <div key={p.paso} className="exp-paso-card">
-                        <div className="exp-paso-icon">
+                      <div key={p.paso} className="exp-paso-card card card-item">
+                        <div className="exp-paso-icon icon-box card-icon">
                           <Icon name={p.icono} size={20} stroke={1.5} />
                         </div>
                         <span className="exp-paso-tiempo">{p.paso}</span>
-                        <p className="exp-paso-titulo">{p.titulo}</p>
-                        <p className="exp-paso-desc">{p.descripcion}</p>
+                        <p className="exp-paso-titulo card-title">{p.titulo}</p>
+                        <p className="exp-paso-desc card-desc">{p.descripcion}</p>
                       </div>
                     ))}
                   </div>
@@ -114,7 +114,7 @@ export default async function ProcesoAgilPage({ params }: PageProps<'/[lang]/exp
               </div>
 
               <aside className="docs-sidebar">
-                <div className="docs-sidebar-card">
+                <div className="docs-sidebar-card card">
                   <p className="docs-sidebar-card-title">{t.relacionadosTitle}</p>
                   <ul className="docs-related-list">
                     {t.relacionados.map((s) => (
@@ -127,10 +127,10 @@ export default async function ProcesoAgilPage({ params }: PageProps<'/[lang]/exp
                     ))}
                   </ul>
                 </div>
-                <div className="mro-cta-sidebar">
+                <div className="mro-cta-sidebar card-dark">
                   <p className="mro-cta-sidebar-titulo">{t.ctaTitle}</p>
                   <p className="mro-cta-sidebar-desc">{t.ctaDesc}</p>
-                  <Link href={lp(lang, t.ctaHref)} className="btn btn-primary" style={{ width: '100%', justifyContent: 'center' }}>
+                  <Link href={lp(lang, t.ctaHref)} className="btn btn-primary btn-block">
                     {t.ctaButton}
                   </Link>
                 </div>

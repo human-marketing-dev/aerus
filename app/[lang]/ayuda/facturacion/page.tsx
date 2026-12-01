@@ -36,7 +36,7 @@ export default async function FacturacionPage({ params }: PageProps<'/[lang]/ayu
     <>
       <Nav lang={lang} />
       <main>
-        <section className="fact-hero">
+        <section className="fact-hero page-hero">
           <div className="container fact-hero-inner">
             <nav className="destino-breadcrumb" aria-label={ui.breadcrumbLabel}>
               <Link href={lp(lang, '/')}>{ui.home}</Link>
@@ -46,10 +46,10 @@ export default async function FacturacionPage({ params }: PageProps<'/[lang]/ayu
               <span aria-current="page">{t.crumb}</span>
             </nav>
             <div className="eyebrow eyebrow--verde">{t.eyebrow}</div>
-            <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
+            <h1 className="section-headline">
               {t.titleA} <span className="accent">{t.titleB}</span>
             </h1>
-            <p className="section-intro" style={{ color: 'rgba(255,255,255,0.65)' }}>
+            <p className="section-intro">
               {t.intro}
             </p>
           </div>
@@ -63,8 +63,8 @@ export default async function FacturacionPage({ params }: PageProps<'/[lang]/ayu
               <div className="fact-content">
 
                 {/* Steps */}
-                <div className="docs-section" style={{ paddingBottom: 40, marginBottom: 40 }}>
-                  <h2 className="docs-h2" style={{ marginBottom: 28 }}>{t.stepsTitle}</h2>
+                <div className="docs-section">
+                  <h2 className="docs-h2">{t.stepsTitle}</h2>
                   <ol className="fact-steps">
                     {t.pasos.map((paso, i) => (
                       <li key={i} className="fact-step">
@@ -79,9 +79,9 @@ export default async function FacturacionPage({ params }: PageProps<'/[lang]/ayu
                 </div>
 
                 {/* Data required */}
-                <div className="docs-section" style={{ paddingBottom: 40, marginBottom: 40 }}>
+                <div className="docs-section">
                   <div className="docs-section-header">
-                    <div className="docs-section-icon">
+                    <div className="docs-section-icon icon-box">
                       <Icon name="lock" size={20} stroke={1.5} />
                     </div>
                     <h2 className="docs-h2">{t.dataTitle}</h2>
@@ -91,7 +91,7 @@ export default async function FacturacionPage({ params }: PageProps<'/[lang]/ayu
                       <li key={i}>{dato}</li>
                     ))}
                   </ul>
-                  <div className="docs-callout" style={{ marginTop: 20 }}>
+                  <div className="docs-callout">
                     <span className="docs-callout-icon" aria-hidden="true">⚑</span>
                     <p>
                       {t.dataNote}
@@ -101,7 +101,7 @@ export default async function FacturacionPage({ params }: PageProps<'/[lang]/ayu
 
                 {/* Mini FAQ */}
                 <div>
-                  <h2 className="docs-h2" style={{ marginBottom: 24 }}>{t.faqTitle}</h2>
+                  <h2 className="docs-h2">{t.faqTitle}</h2>
                   <dl className="destino-faq">
                     {t.preguntas.map((item, i) => (
                       <div key={i} className="destino-faq-item">
@@ -116,7 +116,7 @@ export default async function FacturacionPage({ params }: PageProps<'/[lang]/ayu
 
               {/* Sidebar — portal CTA */}
               <aside className="fact-sidebar">
-                <div className="fact-portal-card">
+                <div className="fact-portal-card card-dark">
                   <p className="fact-portal-tag">{t.portalTag}</p>
                   <h3 className="fact-portal-title">{t.portalTitle}</h3>
                   <p className="fact-portal-desc">

@@ -43,7 +43,7 @@ export default async function PrensaPage({ params }: PageProps<'/[lang]/nosotros
       <main>
 
         {/* Hero */}
-        <section className="prensa-hero">
+        <section className="prensa-hero page-hero">
           <div className="container prensa-hero-inner">
             <nav className="destino-breadcrumb" aria-label={ui.breadcrumbLabel}>
               <Link href={lp(lang, '/')}>{ui.home}</Link>
@@ -53,24 +53,24 @@ export default async function PrensaPage({ params }: PageProps<'/[lang]/nosotros
               <span aria-current="page">{t.crumb}</span>
             </nav>
             <div className="eyebrow eyebrow--verde">{t.eyebrow}</div>
-            <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
+            <h1 className="section-headline">
               {t.titleA} <span className="accent">{t.titleAccent}</span>
             </h1>
-            <p className="section-intro" style={{ color: 'rgba(255,255,255,0.60)' }}>
+            <p className="section-intro">
               {t.intro}
             </p>
           </div>
         </section>
 
-        <section className="prensa-body">
+        <section className="prensa-body section-pad">
           <div className="container">
             <div className="docs-layout">
 
               <div>
                 {/* Fact sheet */}
-                <div className="docs-section" style={{ marginBottom: 48 }}>
-                  <div className="docs-section-header" style={{ marginBottom: 24 }}>
-                    <div className="docs-section-icon">
+                <div className="docs-section">
+                  <div className="docs-section-header">
+                    <div className="docs-section-icon icon-box">
                       <Icon name="plane" size={20} stroke={1.5} />
                     </div>
                     <div>
@@ -91,9 +91,9 @@ export default async function PrensaPage({ params }: PageProps<'/[lang]/nosotros
                 </div>
 
                 {/* Rutas activas */}
-                <div className="docs-section" style={{ marginBottom: 48 }}>
-                  <div className="docs-section-header" style={{ marginBottom: 20 }}>
-                    <div className="docs-section-icon">
+                <div className="docs-section">
+                  <div className="docs-section-header">
+                    <div className="docs-section-icon icon-box">
                       <Icon name="pin" size={20} stroke={1.5} />
                     </div>
                     <div>
@@ -117,8 +117,8 @@ export default async function PrensaPage({ params }: PageProps<'/[lang]/nosotros
 
                 {/* Kit de prensa */}
                 <div>
-                  <div className="docs-section-header" style={{ marginBottom: 24 }}>
-                    <div className="docs-section-icon">
+                  <div className="docs-section-header">
+                    <div className="docs-section-icon icon-box">
                       <Icon name="luggage" size={20} stroke={1.5} />
                     </div>
                     <div>
@@ -128,8 +128,8 @@ export default async function PrensaPage({ params }: PageProps<'/[lang]/nosotros
                   </div>
                   <div className="prensa-kit-grid">
                     {t.kitItems.map((k) => (
-                      <div key={k.titulo} className="prensa-kit-card">
-                        <div className="prensa-kit-icon">
+                      <div key={k.titulo} className="prensa-kit-card card">
+                        <div className="prensa-kit-icon icon-box">
                           <Icon name={k.icono} size={18} stroke={1.5} />
                         </div>
                         <div className="prensa-kit-body">
@@ -140,7 +140,7 @@ export default async function PrensaPage({ params }: PageProps<'/[lang]/nosotros
                       </div>
                     ))}
                   </div>
-                  <div className="docs-callout" style={{ marginTop: 20 }}>
+                  <div className="docs-callout">
                     {t.kitCallout}{' '}
                     <a href={`mailto:${t.contactEmail}`}>{t.contactEmail}</a>.
                   </div>
@@ -149,7 +149,7 @@ export default async function PrensaPage({ params }: PageProps<'/[lang]/nosotros
 
               {/* Sidebar */}
               <aside className="docs-sidebar">
-                <div className="prensa-contacto-card">
+                <div className="prensa-contacto-card card-dark">
                   <p className="prensa-contacto-tag">{t.contactTag}</p>
                   <p className="prensa-contacto-titulo">{t.contactTitle}</p>
                   <div className="prensa-contacto-rows">
@@ -167,7 +167,7 @@ export default async function PrensaPage({ params }: PageProps<'/[lang]/nosotros
                   </p>
                 </div>
 
-                <div className="docs-sidebar-card" style={{ marginTop: 16 }}>
+                <div className="docs-sidebar-card card">
                   <p className="docs-sidebar-card-title">{t.moreTitle}</p>
                   <ul className="docs-related-list">
                     {t.moreLinks.map((r) => (

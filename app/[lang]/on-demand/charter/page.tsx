@@ -40,7 +40,7 @@ export default async function CharterPage({ params }: PageProps<'/[lang]/on-dema
       <Nav lang={lang} />
       <main>
 
-        <section className="corp-hero">
+        <section className="corp-hero page-hero">
           <div className="container corp-hero-inner">
             <nav className="destino-breadcrumb" aria-label={ui.breadcrumbLabel}>
               <Link href={lp(lang, '/')}>{ui.home}</Link>
@@ -50,24 +50,24 @@ export default async function CharterPage({ params }: PageProps<'/[lang]/on-dema
               <span aria-current="page">{t.crumb}</span>
             </nav>
             <div className="eyebrow eyebrow--verde">{t.eyebrow}</div>
-            <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
+            <h1 className="section-headline">
               {t.titleA}<span className="accent">{t.titleAccent}</span>
             </h1>
-            <p className="section-intro" style={{ color: 'rgba(255,255,255,0.60)' }}>
+            <p className="section-intro">
               {t.intro}
             </p>
           </div>
         </section>
 
-        <section className="corp-body">
+        <section className="corp-body section-pad">
           <div className="container">
             <div className="docs-layout">
               <div>
 
                 {/* Para quién es */}
-                <div className="docs-section" style={{ marginBottom: 44 }}>
-                  <div className="docs-section-header" style={{ marginBottom: 24 }}>
-                    <div className="docs-section-icon">
+                <div className="docs-section">
+                  <div className="docs-section-header">
+                    <div className="docs-section-icon icon-box">
                       <Icon name="users" size={20} stroke={1.5} />
                     </div>
                     <div>
@@ -77,21 +77,21 @@ export default async function CharterPage({ params }: PageProps<'/[lang]/on-dema
                   </div>
                   <div className="corp-usos-grid">
                     {t.usos.map((u) => (
-                      <div key={u.titulo} className="corp-uso-card">
-                        <div className="corp-uso-icon">
+                      <div key={u.titulo} className="corp-uso-card card card-item">
+                        <div className="corp-uso-icon icon-box card-icon">
                           <Icon name={u.icono} size={18} stroke={1.5} />
                         </div>
-                        <p className="corp-uso-titulo">{u.titulo}</p>
-                        <p className="corp-uso-desc">{u.desc}</p>
+                        <p className="corp-uso-titulo card-title">{u.titulo}</p>
+                        <p className="corp-uso-desc card-desc">{u.desc}</p>
                       </div>
                     ))}
                   </div>
                 </div>
 
                 {/* Qué incluye */}
-                <div className="docs-section" style={{ marginBottom: 44 }}>
-                  <div className="docs-section-header" style={{ marginBottom: 16 }}>
-                    <div className="docs-section-icon">
+                <div className="docs-section">
+                  <div className="docs-section-header">
+                    <div className="docs-section-icon icon-box">
                       <Icon name="circle-check" size={20} stroke={1.5} />
                     </div>
                     <div>
@@ -106,7 +106,7 @@ export default async function CharterPage({ params }: PageProps<'/[lang]/on-dema
 
                 {/* Cómo funciona */}
                 <div>
-                  <h2 className="docs-h2" style={{ marginBottom: 28 }}>{t.pasosTitulo}</h2>
+                  <h2 className="docs-h2">{t.pasosTitulo}</h2>
                   <ol className="fact-steps">
                     {t.pasos.map((p, i) => (
                       <li key={i} className="fact-step">
@@ -123,21 +123,20 @@ export default async function CharterPage({ params }: PageProps<'/[lang]/on-dema
               </div>
 
               <aside className="docs-sidebar">
-                <div className="mro-cta-sidebar">
+                <div className="mro-cta-sidebar card-dark">
                   <p className="mro-cta-sidebar-titulo">{t.ctaTitulo}</p>
                   <p className="mro-cta-sidebar-desc">
                     {t.ctaDesc}
                   </p>
                   <Link
                     href={lp(lang, t.ctaHref)}
-                    className="btn btn-primary"
-                    style={{ width: '100%', justifyContent: 'center', display: 'flex' }}
+                    className="btn btn-primary btn-block"
                   >
                     {t.ctaBtn}
                   </Link>
                 </div>
 
-                <div className="docs-sidebar-card" style={{ marginTop: 16 }}>
+                <div className="docs-sidebar-card card">
                   <p className="docs-sidebar-card-title">{t.relacionadosTitulo}</p>
                   <ul className="docs-related-list">
                     {t.relacionados.map((r) => (
@@ -151,7 +150,7 @@ export default async function CharterPage({ params }: PageProps<'/[lang]/on-dema
                   </ul>
                 </div>
 
-                <div className="mro-contact-card" style={{ marginTop: 16 }}>
+                <div className="mro-contact-card card">
                   <p className="mro-contact-card-tag">{t.contactoTag}</p>
                   <p className="mro-contact-card-title">{t.contactoTitulo}</p>
                   <div className="mro-contact-row">

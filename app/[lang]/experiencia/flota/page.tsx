@@ -37,7 +37,7 @@ export default async function FlotaPage({ params }: PageProps<'/[lang]/experienc
     <>
       <Nav lang={lang} />
       <main>
-        <section className="exp-hero">
+        <section className="exp-hero page-hero">
           <div className="container exp-hero-inner">
             <nav className="destino-breadcrumb" aria-label={ui.breadcrumbLabel}>
               <Link href={lp(lang, '/')}>{ui.home}</Link>
@@ -47,10 +47,10 @@ export default async function FlotaPage({ params }: PageProps<'/[lang]/experienc
               <span aria-current="page">{t.crumb}</span>
             </nav>
             <div className="eyebrow eyebrow--verde">{t.heroEyebrow}</div>
-            <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
+            <h1 className="section-headline">
               {t.heroTitlePre}<span className="accent">{t.heroTitleAccent}</span>
             </h1>
-            <p className="section-intro" style={{ color: 'rgba(255,255,255,0.65)' }}>
+            <p className="section-intro">
               {t.heroIntro}
             </p>
           </div>
@@ -66,15 +66,15 @@ export default async function FlotaPage({ params }: PageProps<'/[lang]/experienc
           />
         </div>
 
-        <section className="exp-body">
+        <section className="exp-body section-pad">
           <div className="container">
             <div className="docs-layout">
 
               <div>
                 {/* Especificaciones */}
-                <div className="docs-section" style={{ paddingBottom: 40, marginBottom: 40 }}>
-                  <div className="docs-section-header" style={{ marginBottom: 24 }}>
-                    <div className="docs-section-icon">
+                <div className="docs-section">
+                  <div className="docs-section-header">
+                    <div className="docs-section-icon icon-box">
                       <Icon name="plane" size={20} stroke={1.5} />
                     </div>
                     <div>
@@ -94,11 +94,11 @@ export default async function FlotaPage({ params }: PageProps<'/[lang]/experienc
 
                 {/* Ventajas */}
                 <div>
-                  <h2 className="docs-h2" style={{ marginBottom: 24 }}>{t.ventajasTitle}</h2>
+                  <h2 className="docs-h2">{t.ventajasTitle}</h2>
                   <div className="exp-ventajas-grid">
                     {t.ventajas.map((v) => (
-                      <div key={v.titulo} className="exp-ventaja-card">
-                        <div className="exp-ventaja-icon">
+                      <div key={v.titulo} className="exp-ventaja-card card">
+                        <div className="exp-ventaja-icon icon-box">
                           <Icon name={v.icono} size={18} stroke={1.5} />
                         </div>
                         <div>
@@ -112,7 +112,7 @@ export default async function FlotaPage({ params }: PageProps<'/[lang]/experienc
               </div>
 
               <aside className="docs-sidebar">
-                <div className="docs-sidebar-card">
+                <div className="docs-sidebar-card card">
                   <p className="docs-sidebar-card-title">{t.sidebarTitle}</p>
                   <ul className="docs-related-list">
                     {t.relacionados.map((r) => (
@@ -125,10 +125,10 @@ export default async function FlotaPage({ params }: PageProps<'/[lang]/experienc
                     ))}
                   </ul>
                 </div>
-                <div className="mro-cta-sidebar">
+                <div className="mro-cta-sidebar card-dark">
                   <p className="mro-cta-sidebar-titulo">{t.ctaTitle}</p>
                   <p className="mro-cta-sidebar-desc">{t.ctaDesc}</p>
-                  <Link href={lp(lang, t.ctaHref)} className="btn btn-primary" style={{ width: '100%', justifyContent: 'center' }}>
+                  <Link href={lp(lang, t.ctaHref)} className="btn btn-primary btn-block">
                     {t.ctaButton}
                   </Link>
                 </div>

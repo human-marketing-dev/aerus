@@ -88,7 +88,7 @@ export default async function BlogPostPage({ params }: PageProps<'/[lang]/blog/[
       <Nav lang={lang} />
       <main>
 
-        <section className="blog-post-hero">
+        <section className="blog-post-hero page-hero">
           <div className="container blog-post-hero-inner">
             <nav className="destino-breadcrumb" aria-label={t.breadcrumbLabel}>
               <Link href={lp(lang, '/')}>{t.home}</Link>
@@ -108,7 +108,7 @@ export default async function BlogPostPage({ params }: PageProps<'/[lang]/blog/[
           </div>
         </section>
 
-        <section className="blog-post-body">
+        <section className="blog-post-body section-pad">
           <div className="container">
             <div className="blog-post-layout">
 
@@ -120,7 +120,7 @@ export default async function BlogPostPage({ params }: PageProps<'/[lang]/blog/[
               </article>
 
               <aside className="blog-post-sidebar">
-                <div className="docs-sidebar-card">
+                <div className="docs-sidebar-card card">
                   <p className="docs-sidebar-card-title">
                     {post.grupo === 'destinos' ? t.moreDestinos : t.moreAerus}
                   </p>
@@ -137,13 +137,12 @@ export default async function BlogPostPage({ params }: PageProps<'/[lang]/blog/[
                 </div>
 
                 {post.grupo === 'destinos' && (
-                  <div className="mro-cta-sidebar" style={{ marginTop: 16 }}>
+                  <div className="mro-cta-sidebar card-dark">
                     <p className="mro-cta-sidebar-titulo">{t.ctaDestinosTitle}</p>
                     <p className="mro-cta-sidebar-desc">{t.ctaDestinosDesc}</p>
                     <Link
                       href={lp(lang, '/rutas/')}
-                      className="btn btn-primary"
-                      style={{ width: '100%', justifyContent: 'center', display: 'flex' }}
+                      className="btn btn-primary btn-block"
                     >
                       {t.ctaDestinosBtn}
                     </Link>
@@ -151,13 +150,12 @@ export default async function BlogPostPage({ params }: PageProps<'/[lang]/blog/[
                 )}
 
                 {post.grupo === 'aerus' && (
-                  <div className="mro-cta-sidebar" style={{ marginTop: 16 }}>
+                  <div className="mro-cta-sidebar card-dark">
                     <p className="mro-cta-sidebar-titulo">{t.ctaAerusTitle}</p>
                     <p className="mro-cta-sidebar-desc">{t.ctaAerusDesc}</p>
                     <Link
                       href={lp(lang, '/nosotros/')}
-                      className="btn btn-primary"
-                      style={{ width: '100%', justifyContent: 'center', display: 'flex' }}
+                      className="btn btn-primary btn-block"
                     >
                       {t.ctaAerusBtn}
                     </Link>

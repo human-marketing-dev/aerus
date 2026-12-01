@@ -72,7 +72,7 @@ function RouteStrip({ lang, strip, aviso }: { lang: Lang; strip: StripItem[]; av
         )}
         <span>{formatDuracion(r.duracionMin)} {t.flight}</span>
         <span className="dot"/>
-        <Link href={lp(lang, `/rutas/${slug}/`)} className="notif-link">{sinFlecha(t.seeRoute)} <Arrow/></Link>
+        <Link href={lp(lang, `/rutas/${slug}/`)} className="notif-link"><span className="notif-link-text">{sinFlecha(t.seeRoute)}</span><Arrow/></Link>
       </div>
       <button className="notif-close" onClick={() => setOpen(false)} aria-label={t.close}>
         <span aria-hidden="true">×</span>

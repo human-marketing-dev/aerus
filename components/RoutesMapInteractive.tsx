@@ -295,7 +295,7 @@ export default function RoutesMapInteractive({ lang, t, cities, routes }: Props)
             <div className="rmi-legend-item">
               <svg width="16" height="16" viewBox="0 0 16 16" style={{ flexShrink: 0 }}>
                 <circle cx="8" cy="8" r="4" fill="var(--aerus-spring-green)" />
-                <circle cx="8" cy="8" r="7" fill="none" stroke="#FF7A40" strokeWidth="1.5" />
+                <circle cx="8" cy="8" r="7" fill="none" style={{ stroke: 'var(--viva-orange)' }} strokeWidth="1.5" />
               </svg>
               {t.leyendaViva}
             </div>

@@ -39,7 +39,7 @@ export default async function EquipajePage({ params }: PageProps<'/[lang]/ayuda/
       <Nav lang={lang} />
       <main>
         {/* Hero */}
-        <section className="eq-hero">
+        <section className="eq-hero page-hero">
           <div className="container eq-hero-inner">
             <nav className="destino-breadcrumb" aria-label={ui.breadcrumbLabel}>
               <Link href={lp(lang, '/')}>{ui.home}</Link>
@@ -49,17 +49,17 @@ export default async function EquipajePage({ params }: PageProps<'/[lang]/ayuda/
               <span aria-current="page">{t.crumb}</span>
             </nav>
             <div className="eyebrow eyebrow--verde">{t.eyebrow}</div>
-            <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
+            <h1 className="section-headline">
               {t.titleA} <span className="accent">{t.titleB}</span>
             </h1>
-            <p className="section-intro" style={{ color: 'rgba(255,255,255,0.65)' }}>
+            <p className="section-intro">
               {t.intro}
             </p>
           </div>
         </section>
 
         {/* Comparison table */}
-        <section className="eq-compare-section">
+        <section className="eq-compare-section section-pad">
           <div className="container">
             <div className="eq-compare-eyebrow">
               <div className="eyebrow">{t.compareEyebrow}</div>
@@ -106,7 +106,7 @@ export default async function EquipajePage({ params }: PageProps<'/[lang]/ayuda/
             {/* Mobile cards */}
             <div className="eq-cards" aria-label={ui.cardsLabel}>
               {tarifas.map((tarifa, col) => (
-                <div key={tarifa.nombre} className={`eq-card${tarifa.destacada ? ' eq-card-featured' : ''}`}>
+                <div key={tarifa.nombre} className={`eq-card card-media${tarifa.destacada ? ' eq-card-featured' : ''}`}>
                   <div className="eq-card-header">
                     <span className="eq-card-tag">{tarifa.etiqueta}</span>
                     <span className="eq-card-nombre">{tarifa.nombre}</span>
@@ -136,7 +136,7 @@ export default async function EquipajePage({ params }: PageProps<'/[lang]/ayuda/
               {t.secciones.map((sec, i) => (
                 <div key={i} className="docs-section">
                   <div className="docs-section-header">
-                    <div className="docs-section-icon">
+                    <div className="docs-section-icon icon-box">
                       <Icon name={sec.icono} size={20} stroke={1.5} />
                     </div>
                     <div>

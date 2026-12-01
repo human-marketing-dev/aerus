@@ -43,7 +43,7 @@ export default async function NosotrosPage({ params }: PageProps<'/[lang]/nosotr
       <main>
 
         {/* ── Hero ── */}
-        <section className="nos-hero">
+        <section className="nos-hero page-hero">
           <div className="nos-hero-inner">
             <div className="eyebrow eyebrow--verde">{t.heroEyebrow}</div>
             <h1 className="nos-hero-headline">
@@ -60,7 +60,7 @@ export default async function NosotrosPage({ params }: PageProps<'/[lang]/nosotr
         </section>
 
         {/* ── Declaración ── */}
-        <section className="nos-declaracion">
+        <section className="nos-declaracion section-pad">
           <div className="nos-declaracion-inner">
             <p className="eyebrow eyebrow--verde">{t.missionLabel}</p>
             <blockquote className="nos-declaracion-quote">
@@ -84,7 +84,7 @@ export default async function NosotrosPage({ params }: PageProps<'/[lang]/nosotr
         </section>
 
         {/* ── Historia ── */}
-        <section className="nos-historia">
+        <section className="nos-historia section-pad">
           <div className="nos-historia-inner">
             <div className="nos-historia-texto">
               <p className="eyebrow">{t.historiaEyebrow}</p>
@@ -105,7 +105,7 @@ export default async function NosotrosPage({ params }: PageProps<'/[lang]/nosotr
         </section>
 
         {/* ── Valores ── */}
-        <section className="nos-valores">
+        <section className="nos-valores section-pad">
           <div className="nos-valores-inner">
             <div className="nos-valores-header">
               <p className="eyebrow eyebrow--verde">{t.valoresTitulo}</p>
@@ -142,7 +142,7 @@ export default async function NosotrosPage({ params }: PageProps<'/[lang]/nosotr
         </section>
 
         {/* ── CTA ── */}
-        <section className="nos-cta">
+        <section className="nos-cta section-pad-sm">
           <div className="nos-cta-inner">
             <div className="nos-cta-texto">
               <p className="eyebrow">{t.ctaEyebrow}</p>

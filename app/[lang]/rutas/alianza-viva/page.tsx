@@ -47,7 +47,7 @@ export default async function AlianzaVivaPage({ params }: PageProps<'/[lang]/rut
       <main>
 
         {/* Hero */}
-        <section className="viva-hero">
+        <section className="viva-hero page-hero">
           <div className="container viva-hero-inner">
             <nav className="destino-breadcrumb" aria-label={ui.breadcrumbLabel}>
               <Link href={lp(lang, '/')}>{ui.home}</Link>
@@ -57,24 +57,24 @@ export default async function AlianzaVivaPage({ params }: PageProps<'/[lang]/rut
               <span aria-current="page">{t.crumb}</span>
             </nav>
             <div className="eyebrow eyebrow--verde">{t.eyebrow}</div>
-            <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
+            <h1 className="section-headline">
               {t.titleA}<span className="accent">{t.titleAccent}</span>
             </h1>
-            <p className="section-intro" style={{ color: 'rgba(255,255,255,0.60)' }}>
+            <p className="section-intro">
               {t.intro}
             </p>
           </div>
         </section>
 
-        <section className="viva-body">
+        <section className="viva-body section-pad">
           <div className="container">
             <div className="docs-layout">
 
               <div>
                 {/* Cómo funciona */}
-                <div className="docs-section" style={{ marginBottom: 44 }}>
-                  <div className="docs-section-header" style={{ marginBottom: 24 }}>
-                    <div className="docs-section-icon">
+                <div className="docs-section">
+                  <div className="docs-section-header">
+                    <div className="docs-section-icon icon-box">
                       <Icon name="swap" size={20} stroke={1.5} />
                     </div>
                     <div>
@@ -96,9 +96,9 @@ export default async function AlianzaVivaPage({ params }: PageProps<'/[lang]/rut
                 </div>
 
                 {/* Hubs de conexión */}
-                <div className="docs-section" style={{ marginBottom: 44 }}>
-                  <div className="docs-section-header" style={{ marginBottom: 20 }}>
-                    <div className="docs-section-icon">
+                <div className="docs-section">
+                  <div className="docs-section-header">
+                    <div className="docs-section-icon icon-box">
                       <Icon name="pin" size={20} stroke={1.5} />
                     </div>
                     <div>
@@ -108,7 +108,7 @@ export default async function AlianzaVivaPage({ params }: PageProps<'/[lang]/rut
                   </div>
                   <div className="viva-hubs-grid">
                     {t.hubs.map(h => (
-                      <div key={h.destino.slug} className="viva-hub-card">
+                      <div key={h.destino.slug} className="viva-hub-card card">
                         <div className="viva-hub-header">
                           <span className="viva-hub-iata">{h.destino.iata}</span>
                           <p className="viva-hub-ciudad">{h.destino.nombre}</p>
@@ -129,8 +129,8 @@ export default async function AlianzaVivaPage({ params }: PageProps<'/[lang]/rut
 
                 {/* Beneficios */}
                 <div>
-                  <div className="docs-section-header" style={{ marginBottom: 16 }}>
-                    <div className="docs-section-icon">
+                  <div className="docs-section-header">
+                    <div className="docs-section-icon icon-box">
                       <Icon name="circle-check" size={20} stroke={1.5} />
                     </div>
                     <div>
@@ -146,21 +146,20 @@ export default async function AlianzaVivaPage({ params }: PageProps<'/[lang]/rut
 
               {/* Sidebar */}
               <aside className="docs-sidebar">
-                <div className="mro-cta-sidebar">
+                <div className="mro-cta-sidebar card-dark">
                   <p className="mro-cta-sidebar-titulo">{t.helpTitle}</p>
                   <p className="mro-cta-sidebar-desc">
                     {t.helpDesc}
                   </p>
                   <Link
                     href={lp(lang, t.helpHref)}
-                    className="btn btn-primary"
-                    style={{ width: '100%', justifyContent: 'center', display: 'flex' }}
+                    className="btn btn-primary btn-block"
                   >
                     {t.helpCta}
                   </Link>
                 </div>
 
-                <div className="docs-sidebar-card" style={{ marginTop: 16 }}>
+                <div className="docs-sidebar-card card">
                   <p className="docs-sidebar-card-title">{t.aerusRoutes}</p>
                   <ul className="docs-related-list">
                     {RUTAS_AERUS.map(r => (

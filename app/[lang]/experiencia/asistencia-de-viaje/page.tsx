@@ -36,7 +36,7 @@ export default async function AsistenciaDeViajePage({ params }: PageProps<'/[lan
     <>
       <Nav lang={lang} />
       <main>
-        <section className="exp-hero">
+        <section className="exp-hero page-hero">
           <div className="container exp-hero-inner">
             <nav className="destino-breadcrumb" aria-label={ui.breadcrumbLabel}>
               <Link href={lp(lang, '/')}>{ui.home}</Link>
@@ -46,23 +46,23 @@ export default async function AsistenciaDeViajePage({ params }: PageProps<'/[lan
               <span aria-current="page">{t.crumb}</span>
             </nav>
             <div className="eyebrow eyebrow--verde">{t.heroEyebrow}</div>
-            <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
+            <h1 className="section-headline">
               {t.heroTitlePre}<span className="accent">{t.heroTitleAccent}</span>
             </h1>
-            <p className="section-intro" style={{ color: 'rgba(255,255,255,0.65)' }}>
+            <p className="section-intro">
               {t.heroIntro}
             </p>
           </div>
         </section>
 
-        <section className="exp-body">
+        <section className="exp-body section-pad">
           <div className="container">
             <div className="docs-layout">
 
               <div>
-                <div className="docs-section" style={{ paddingBottom: 40, marginBottom: 40 }}>
-                  <div className="docs-section-header" style={{ marginBottom: 24 }}>
-                    <div className="docs-section-icon">
+                <div className="docs-section">
+                  <div className="docs-section-header">
+                    <div className="docs-section-icon icon-box">
                       <Icon name="support" size={20} stroke={1.5} />
                     </div>
                     <div>
@@ -72,8 +72,8 @@ export default async function AsistenciaDeViajePage({ params }: PageProps<'/[lan
                   </div>
                   <div className="exp-asistencia-grid">
                     {t.servicios.map((s) => (
-                      <div key={s.titulo} className="exp-asistencia-card">
-                        <div className="exp-asistencia-icon">
+                      <div key={s.titulo} className="exp-asistencia-card card">
+                        <div className="exp-asistencia-icon icon-box">
                           <Icon name={s.icono} size={18} stroke={1.5} />
                         </div>
                         <div>
@@ -97,7 +97,7 @@ export default async function AsistenciaDeViajePage({ params }: PageProps<'/[lan
               </div>
 
               <aside className="docs-sidebar">
-                <div className="docs-sidebar-card">
+                <div className="docs-sidebar-card card">
                   <p className="docs-sidebar-card-title">{t.canalesTitle}</p>
                   <div className="exp-canales-list">
                     {t.canales.map((c) => (
@@ -111,7 +111,7 @@ export default async function AsistenciaDeViajePage({ params }: PageProps<'/[lan
                     ))}
                   </div>
                 </div>
-                <div className="docs-sidebar-card" style={{ marginTop: 16 }}>
+                <div className="docs-sidebar-card card">
                   <p className="docs-sidebar-card-title">{t.relacionadosTitle}</p>
                   <ul className="docs-related-list">
                     {t.relacionados.map((r) => (

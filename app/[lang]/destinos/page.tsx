@@ -41,7 +41,7 @@ export default async function DestinosPage({ params }: PageProps<'/[lang]/destin
       <main>
 
         {/* ── Hero ──────────────────────────────────────────── */}
-        <section className="destinos-hero">
+        <section className="destinos-hero page-hero">
           <div className="container">
             <div className="eyebrow eyebrow--verde">
               {t.eyebrow}
@@ -73,12 +73,12 @@ export default async function DestinosPage({ params }: PageProps<'/[lang]/destin
         </section>
 
         {/* ── Hub feature cards ─────────────────────────────── */}
-        <section className="destinos-hubs-section">
+        <section className="destinos-hubs-section section-pad">
           <div className="container">
             <div className="eyebrow destinos-sub-eyebrow">{t.hubsEyebrow}</div>
             <div className="destinos-hubs-grid">
               {hubs.map(d => (
-                <Link key={d.slug} href={lp(lang, `/destinos/${d.slug}`)} className="dest-hub-card">
+                <Link key={d.slug} href={lp(lang, `/destinos/${d.slug}`)} className="dest-hub-card card-media">
                   <div
                     className="dest-hub-card-visual"
                     style={d.imagen ? { backgroundImage: `url(${d.imagen})`, backgroundPosition: d.imagenPosicion } : undefined}
@@ -103,7 +103,7 @@ export default async function DestinosPage({ params }: PageProps<'/[lang]/destin
 
         {/* ── Destination grid ──────────────────────────────── */}
         {resto.length > 0 && (
-          <section className="destinos-all-section">
+          <section className="destinos-all-section section-pad">
             <div className="container">
               <div className="destinos-all-header">
                 <div className="eyebrow">{t.allEyebrow}</div>
@@ -113,7 +113,7 @@ export default async function DestinosPage({ params }: PageProps<'/[lang]/destin
               </div>
               <div className="destinos-grid">
                 {resto.map(d => (
-                  <Link key={d.slug} href={lp(lang, `/destinos/${d.slug}`)} className="dest-card">
+                  <Link key={d.slug} href={lp(lang, `/destinos/${d.slug}`)} className="dest-card card-media">
                     <div
                       className="dest-card-img"
                       style={d.imagen ? { backgroundImage: `url(${d.imagen})`, backgroundPosition: d.imagenPosicion } : undefined}

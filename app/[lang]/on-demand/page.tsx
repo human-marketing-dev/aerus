@@ -31,30 +31,30 @@ export default async function OnDemandPage({ params }: PageProps<'/[lang]/on-dem
       <main>
 
         {/* Hero */}
-        <section className="corp-hero">
+        <section className="corp-hero page-hero">
           <div className="container corp-hero-inner">
             <div className="eyebrow eyebrow--verde">{t.eyebrow}</div>
-            <h1 className="section-headline" style={{ color: 'var(--aerus-white)' }}>
+            <h1 className="section-headline">
               {t.titleA}<span className="accent">{t.titleAccent}</span>
             </h1>
-            <p className="section-intro" style={{ color: 'rgba(255,255,255,0.60)' }}>
+            <p className="section-intro">
               {t.intro}
             </p>
           </div>
         </section>
 
         {/* Servicios */}
-        <section className="corp-servicios-section">
+        <section className="corp-servicios-section section-pad">
           <div className="container">
             <div className="corp-servicios-grid">
               {t.servicios.map((s) => (
-                <Link key={s.href} href={lp(lang, s.href)} className="corp-servicio-card">
-                  <div className="corp-servicio-icon">
+                <Link key={s.href} href={lp(lang, s.href)} className="corp-servicio-card card card-item card-hover">
+                  <div className="corp-servicio-icon icon-box card-icon">
                     <Icon name={s.icono} size={22} stroke={1.5} />
                   </div>
-                  <p className="corp-servicio-titulo">{s.titulo}</p>
-                  <p className="corp-servicio-desc">{s.desc}</p>
-                  <span className="corp-servicio-arr">
+                  <p className="corp-servicio-titulo card-title">{s.titulo}</p>
+                  <p className="corp-servicio-desc card-desc">{s.desc}</p>
+                  <span className="corp-servicio-arr card-link">
                     {s.cta} <Arrow/>
                   </span>
                 </Link>
@@ -64,7 +64,7 @@ export default async function OnDemandPage({ params }: PageProps<'/[lang]/on-dem
         </section>
 
         {/* Ventajas strip */}
-        <section className="corp-ventajas-section">
+        <section className="corp-ventajas-section section-pad-sm">
           <div className="container corp-ventajas-inner">
             <p className="eyebrow eyebrow--verde">{t.ventajasTitulo}</p>
             <div className="corp-ventajas-grid">
@@ -79,7 +79,7 @@ export default async function OnDemandPage({ params }: PageProps<'/[lang]/on-dem
         </section>
 
         {/* CTA */}
-        <section className="corp-cta-section">
+        <section className="corp-cta-section section-pad-sm">
           <div className="container corp-cta-inner">
             <div>
               <p className="eyebrow eyebrow--verde">{t.ctaEyebrow}</p>
